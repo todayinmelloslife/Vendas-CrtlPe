@@ -1,0 +1,21 @@
+name: Publicar ramo deploy
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Checar PHP
+        run: for f in site/*.php; do php -l "$f"; done
+      - name: Publicar só a pasta site/ no ramo deploy
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git subtree split --prefix site -b deploy-tmp
+          git push -f origin deploy-tmp:deploy

@@ -1,0 +1,32 @@
+Options -Indexes
+DirectoryIndex index.php
+ServerSignature Off
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^\.well-known/acme-challenge/ - [L]
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+RewriteRule ^(lib\.php|.*\.md|.*\.sqlite.*|.*\.log|.*\.bak|.*\.zip)$ - [F,L]
+RewriteRule ^foto/([a-z0-9]{24}\.(jpg|png|webp|gif))$ foto.php?id=$1 [L,QSA]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
+</IfModule>
+<FilesMatch "^(lib\.php|.*\.md|.*\.sqlite.*|.*\.log|.*\.bak|.*\.zip)$">
+Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always unset X-Powered-By
+<FilesMatch "\.(css|js|webp|png|jpg|svg)$">
+Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+</IfModule>
+<IfModule mod_php.c>
+php_flag display_errors off
+php_flag expose_php off
+</IfModule>
