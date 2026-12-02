@@ -43,7 +43,8 @@ nav a:hover{background:var(--pink2)}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(52px,7.4vw,104px);color:var(--ink)}
 .hero h1 em{font-style:normal;color:var(--pink)}
-.hero p{font-size:18px;max-width:34em;color:#2b2b33;margin:18px 0 26px}
+.hero p{font-size:19px;max-width:34em;color:#2b2b33;margin:18px 0 0}
+.hero p.sub2{font-size:16px;color:var(--mut);margin:10px 0 26px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .win{border:2px solid var(--ink);border-radius:18px;overflow:hidden;background:#fff;box-shadow:6px 6px 0 var(--ink)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:var(--lime);border-bottom:2px solid var(--ink)}
@@ -93,7 +94,8 @@ nav a:hover{background:var(--pink2)}
 .pinkb{background:var(--pink);color:#fff;border-block:2px solid var(--ink)}
 .nost{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
 .nost .h2{color:#fff}
-.nost p{font-size:18px;max-width:32em}
+.nost p{font-size:18px;max-width:32em;margin:0 0 10px}
+.nost .btn{margin-top:14px}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .tiles img{width:100%;aspect-ratio:1;object-fit:cover;border:2px solid var(--ink);border-radius:12px;background:#fff}
 .tiles img:nth-child(2){transform:translateY(18px) rotate(2deg)}.tiles img:nth-child(4){transform:rotate(-3deg)}
@@ -101,12 +103,19 @@ nav a:hover{background:var(--pink2)}
 .box{border:2px solid var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:14px;align-items:start}
 .box h3{font-size:clamp(30px,3.6vw,44px)}
 .box p{margin:0;max-width:30em}
-.box.l{background:var(--lime)}.box.k{background:var(--ink);color:#fff}.box.k h3{color:var(--pink)}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px;counter-reset:s}
+.gift{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}.gift p{margin:0 0 8px}.gift .btn{margin-top:10px}.gift .tiles img:nth-child(4){transform:none}.box.k{background:var(--ink);color:#fff}.box.k h3{color:var(--pink)}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.steps li{border:2px solid var(--ink);border-radius:16px;padding:18px;background:#fff;display:flex;flex-direction:column;gap:12px}
+.steps .n{display:grid;place-items:center;width:52px;height:52px;border:2px solid var(--ink);border-radius:50%;font-family:Anton,sans-serif;font-size:28px;box-shadow:3px 3px 0 var(--ink)}
+.steps b{font-size:18px;line-height:1.2}.steps p{margin:6px 0 0;color:#33333b}
 .step .bar{font-size:13px}
 .step .in{padding:16px}
 .step svg{width:54px;height:54px}
 .step b{display:block;font-size:18px;margin:8px 0 4px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.cols div{border-top:4px solid var(--pink);padding-top:12px}
+.cols h3{margin:0 0 6px;font-size:19px}.cols p{margin:0;color:#33333b}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,60px)}
 details{border:2px solid var(--ink);border-radius:14px;margin-bottom:10px;background:#fff}
 summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
@@ -169,11 +178,16 @@ footer{background:var(--ink);color:#ddd}
 .pix{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .okk{text-align:center;padding:30px 22px;display:grid;gap:12px;justify-items:center}
 .okk img{width:140px;border-radius:50%;border:2px solid var(--ink)}
+.zap{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;flex-direction:column;align-items:end;gap:10px}
+.zapbtn{width:60px;height:60px;border-radius:50%;border:2px solid var(--ink);background:#25d366;display:grid;place-items:center;box-shadow:3px 3px 0 var(--ink)}
+.zapbtn:hover{transform:translateY(-2px)}
+.zapbox{position:relative;width:min(300px,calc(100vw - 32px));background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:5px 5px 0 var(--ink);display:grid;gap:8px}
+.zapbox p{margin:0}.zapbox img{width:54px;height:54px;border-radius:50%;border:2px solid var(--ink)}.zapbox .x{position:absolute;top:10px;right:10px}.zapbox small{color:var(--mut)}.zapbox .btn{background:#25d366}
 .toast{position:fixed;left:50%;top:calc(84px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:50;background:var(--ink);color:var(--lime);padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid var(--lime)}
 .sample{font-size:13px;color:var(--mut);text-align:center;margin:14px 0 0}
-@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.cats .cat:nth-child(n+4){display:none}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ft{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){nav{display:none}.hd .ic{margin-left:auto}.hero,.nost,.faq,.duo,.pd{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pd .im{border-right:0;border-bottom:2px solid var(--ink)}.fg{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.cats .cat:nth-child(n+4){display:block}.cats .cat:nth-child(5){display:none}.trust{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.trust div{flex-direction:column;align-items:start;gap:6px;padding:12px}.trust small{display:none}.steps{grid-template-columns:minmax(0,1fr)}.card h3{font-size:15px}.pr b{font-size:17px}.card .bd{padding:10px}.ft{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.cats .cat:nth-child(n+4){display:none}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.ft{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.gift{grid-template-columns:minmax(0,1fr)}nav{display:none}.hd .ic{margin-left:auto}.hero,.nost,.faq,.duo,.pd{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pd .im{border-right:0;border-bottom:2px solid var(--ink)}.fg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.cats .cat:nth-child(n+4){display:block}.cats .cat:nth-child(5){display:none}.trust{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.trust div{flex-direction:column;align-items:start;gap:6px;padding:12px}.trust small{display:none}.steps{grid-template-columns:minmax(0,1fr)}.steps li{flex-direction:row;align-items:start}.steps .n{flex:none}.card h3{font-size:15px}.pr b{font-size:17px}.card .bd{padding:10px}.ft{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -189,7 +203,8 @@ footer{background:var(--ink);color:#ddd}
  <div class="hero">
   <div>
    <h1 class="h">decoração y2k <em>impressa em 3D</em></h1>
-   <p>Objetos com cara de anos 2000 pro seu quarto, sua mesa e sua bolsa. Escolhe a cor, paga no site e recebe em casa, em qualquer lugar do Brasil.</p>
+   <p>Objetos 3D com cara de anos 2000 pro seu quarto, sua mesa e sua bolsa.</p>
+   <p class="sub2">Cada peça 3D é impressa sob encomenda, na cor que você escolher, e chega na sua casa em qualquer lugar do Brasil.</p>
    <div class="cta"><a class="btn k" href="#loja">ver a loja</a><a class="btn w2" href="#presentes">ideias de presente</a></div>
   </div>
   <div class="win" aria-label="vitrine ilustrada">
@@ -221,12 +236,12 @@ footer{background:var(--ink);color:#ddd}
 </div></section>
 
 <section class="band" id="categorias" style="padding-top:0"><div class="w">
- <h2 class="h h2">escolhe por onde começar</h2>
+ <h2 class="h h2">objetos 3D pra cada cantinho</h2>
  <div class="cats" id="cats"></div>
 </div></section>
 
 <section class="band" id="loja" style="background:var(--soft);border-block:2px solid var(--ink)"><div class="w">
- <div class="sh"><h2 class="h h2">os queridinhos</h2><p style="margin:0;color:var(--mut)" id="cnt"></p></div>
+ <div class="sh"><h2 class="h h2">peças 3D mais amadas</h2><p style="margin:0;color:var(--mut)" id="cnt"></p></div>
  <div class="chips" id="chips" role="group" aria-label="filtrar por categoria"></div>
  <div class="grid" id="grid"></div>
  <div class="more" id="more"></div>
@@ -235,29 +250,34 @@ footer{background:var(--ink);color:#ddd}
 <section class="band pinkb"><div class="w nost">
  <div>
   <h2 class="h h2">saudade de um tempo que você nem viveu direito</h2>
-  <p>Fita cassete, celular de flip, TV de antena. A gente pegou a estética dos anos 2000 e imprimiu em 3D, camada por camada, em cores pastel. Fica lindo no quarto, na mesa e no seu feed.</p>
+  <p>Fita cassete, celular de flip, TV de antena.</p>
+  <p>A gente pegou a estética dos anos 2000 e transformou em objetos 3D, impressos camada por camada em cores pastel.</p>
+  <p>Fica lindo no quarto, na mesa e no seu feed.</p>
   <a class="btn" href="#loja" data-cat="quarto">ver decoração de quarto</a>
  </div>
  <div class="tiles"><img src="img/mini-retro-tv.webp" alt="mini tv retrô"><img src="img/brinco-fita-cassete.webp" alt="brinco fita cassete"><img src="img/chaveiro-instax.webp" alt="chaveiro câmera instantânea"><img src="img/funky-retro-pop-shelf.webp" alt="prateleira retrô"><img src="img/espelho-tomada.webp" alt="espelho de tomada ondulado"><img src="img/lollipop-swirl-coaster.webp" alt="porta-copos pirulito"></div>
 </div></section>
 
-<section class="band" id="presentes"><div class="w duo">
- <div class="box l"><h3 class="h">feito pra quem mora em quarto de 9 m²</h3><p>Quarto pequeno, república, kitnet. Nossos objetos são pequenos, leves e úteis, e cabem no orçamento de quem ainda vive de vale-refeição.</p><button class="btn k" data-max="30">ver até R$ 30</button></div>
- <div class="box k"><h3 class="h">presente que ninguém mais vai dar igual</h3><p>Chaveiro, keycap ou porta-batom na cor favorita de quem vai ganhar. Original, barato e com cara de que você pensou nisso há semanas.</p><button class="btn" data-cat="chaveiros">ideias de presente</button></div>
+<section class="band" id="presentes"><div class="w">
+ <div class="box k gift"><div><h3 class="h">presente impresso em 3D que ninguém mais vai dar igual</h3><p>Chaveiro 3D, keycap ou porta-batom na cor favorita de quem vai ganhar.</p><p>Original, com preço justo e cara de que você pensou nisso há semanas.</p><button class="btn" data-cat="chaveiros">ver ideias de presente</button></div><div class="tiles"><img src="img/chaveiro-margarida.webp" alt="chaveiro margarida impresso em 3D"><img src="img/keycaps-pastel.webp" alt="keycaps impressas em 3D"><img src="img/flip-phone-card-holder.webp" alt="porta-cartão 3D celular flip"></div></div>
 </div></section>
 
 <section class="band" id="como" style="padding-top:0"><div class="w">
- <h2 class="h h2">como sua peça chega até você</h2>
- <div class="steps">
-  <div class="win step"><div class="bar"><span class="px">passo 1</span><span class="dots"><i></i><i></i><i></i></span></div><div class="in"><svg viewBox="0 0 54 54"><circle cx="24" cy="24" r="15" fill="#b4f50f" stroke="#111" stroke-width="3"/><path d="M35 35l12 12" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg><b>escolhe</b>o objeto e a cor que combina com você.</div></div>
-  <div class="win step"><div class="bar p"><span class="px">passo 2</span><span class="dots"><i></i><i></i><i></i></span></div><div class="in"><svg viewBox="0 0 54 54"><rect x="6" y="12" width="42" height="30" rx="5" fill="#ff2db4" stroke="#111" stroke-width="3"/><path d="M6 21h42" stroke="#111" stroke-width="5"/></svg><b>paga</b>com Pix ou cartão, sem precisar chamar ninguém no direct.</div></div>
-  <div class="win step"><div class="bar"><span class="px">passo 3</span><span class="dots"><i></i><i></i><i></i></span></div><div class="in"><svg viewBox="0 0 54 54"><rect x="8" y="6" width="38" height="34" rx="3" fill="#fff" stroke="#111" stroke-width="3"/><path d="M14 40v8h26v-8" fill="#b4f50f" stroke="#111" stroke-width="3"/><path d="M20 30h14l-7-12z" fill="#ff2db4" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/><path d="M27 10v8" stroke="#111" stroke-width="3"/></svg><b>a gente imprime</b>seu pedido entra direto na fila da nossa impressora.</div></div>
-  <div class="win step"><div class="bar p"><span class="px">passo 4</span><span class="dots"><i></i><i></i><i></i></span></div><div class="in"><svg viewBox="0 0 54 54"><path d="M8 18l19-10 19 10v22L27 50 8 40z" fill="#e8c48f" stroke="#111" stroke-width="3" stroke-linejoin="round"/><path d="M8 18l19 10 19-10M27 28v22" fill="none" stroke="#111" stroke-width="3"/></svg><b>chega em casa</b>com código de rastreio no seu e-mail.</div></div>
+ <h2 class="h h2">passo a passo do seu pedido</h2>
+ <ol class="steps"><li><span class="n" style="background:#b4f50f">1</span><div><b>escolhe a peça 3D e a cor</b><p>Navega pela loja, abre o produto e escolhe a cor que combina com você.</p></div></li><li><span class="n" style="background:#ff2db4">2</span><div><b>paga no site</b><p>Pix com desconto ou cartão em até 3x, pelo Mercado Pago. Não precisa chamar ninguém no direct.</p></div></li><li><span class="n" style="background:#b4f50f">3</span><div><b>a gente imprime sua peça em 3D</b><p>Seu pedido entra direto na fila da nossa impressora 3D e é impresso camada por camada.</p></div></li><li><span class="n" style="background:#ff2db4">4</span><div><b>embala e posta nos Correios</b><p>A peça 3D é conferida, embalada com carinho e sai de Curitiba com código de rastreio.</p></div></li><li><span class="n" style="background:#b4f50f">5</span><div><b>chega na sua casa</b><p>Você acompanha a entrega pelo código de rastreio que chega no seu e-mail.</p></div></li></ol>
+</div></section>
+
+<section class="band" id="sobre3d" style="padding-top:0"><div class="w about">
+ <h2 class="h h2">impressão 3D de verdade, feita em Curitiba</h2>
+ <div class="cols">
+  <div><h3>o que é uma peça 3D?</h3><p>É um objeto criado num modelo digital e impresso por uma impressora 3D, que derrete o filamento e monta a peça camada por camada.</p></div>
+  <div><h3>do que são feitos nossos objetos 3D?</h3><p>Usamos PLA, um filamento de origem vegetal. A peça 3D fica leve, firme e com cores vivas.</p></div>
+  <div><h3>por que impresso sob encomenda?</h3><p>Cada produto 3D é impresso depois do seu pedido, na cor que você escolheu. Assim não sobra estoque parado e você recebe uma peça feita pra você.</p></div>
  </div>
 </div></section>
 
 <section class="band" id="duvidas" style="background:var(--soft);border-top:2px solid var(--ink)"><div class="w faq">
- <div><h2 class="h h2">dúvidas</h2><p style="color:var(--mut)">Não achou? Manda um oi no Instagram @ctrlpe.</p></div>
+ <div><h2 class="h h2">dúvidas</h2><p style="color:var(--mut)">Não achou sua dúvida? Chama a gente no WhatsApp (41) 99215-1906.</p></div>
  <div id="faq"></div>
 </div></section>
 
@@ -269,14 +289,18 @@ footer{background:var(--ink);color:#ddd}
 
 <footer class="band"><div class="w">
  <div class="ft">
-  <div><a class="logo" href="#inicio"><img src="img/logo.webp" alt=""><b>ctrl pê</b></a><p>Objetos y2k impressos em 3D, feitos sob demanda e enviados pra todo o Brasil.</p><div class="pay"><span>Pix</span><span>Visa</span><span>Mastercard</span><span>Elo</span><span>Mercado Pago</span></div></div>
+  <div><a class="logo" href="#inicio"><img src="img/logo.webp" alt=""><b>ctrl pê</b></a><p>Loja de impressão 3D em Curitiba. Objetos 3D y2k, peças 3D decorativas e presentes impressos em 3D, enviados pra todo o Brasil.</p><div class="pay"><span>Pix</span><span>Visa</span><span>Mastercard</span><span>Elo</span><span>Mercado Pago</span></div></div>
   <div><h4>loja</h4><a href="#loja" data-cat="quarto">quarto</a><a href="#loja" data-cat="mesa">mesa e setup</a><a href="#loja" data-cat="beleza">beleza</a><a href="#loja" data-cat="chaveiros">chaveiros e acessórios</a><a href="#loja" data-cat="games">games</a></div>
   <div><h4>ajuda</h4><a href="#como">como funciona</a><a href="#duvidas">dúvidas</a><a href="#duvidas">trocas e devoluções</a><a href="#duvidas">prazos e frete</a></div>
-  <div><h4>fala com a gente</h4><a href="#inicio">Instagram @ctrlpe</a><a href="#inicio">TikTok @ctrlpe</a><a href="#inicio">oi@ctrlpe.com.br</a></div>
+  <div><h4>fala com a gente</h4><a href="https://wa.me/5541992151906" target="_blank" rel="noopener">WhatsApp (41) 99215-1906</a><a href="#inicio">Instagram @ctrlpe</a><a href="#inicio">TikTok @ctrlpe</a></div>
  </div>
  <div class="legal"><span>ctrl pê · CNPJ 00.000.000/0001-00</span><span>protótipo: preços, prazos, frete e contatos são de exemplo. Produtos, fotos e cores vêm da Central.</span></div>
 </div></footer>
 
+<div class="zap" id="zap">
+ <div class="zapbox" id="zapbox" hidden><button class="x" id="zapX" aria-label="fechar">✕</button><img src="img/logo.webp" alt=""><p><b>oi! precisa de ajuda com sua peça 3D?</b></p><p>Tira dúvida de cor, tamanho, frete ou pede uma peça 3D personalizada.</p><a class="btn" href="https://wa.me/5541992151906?text=Oi%2C%20ctrl%20p%C3%AA!%20Vim%20pelo%20site%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">chamar no WhatsApp</a><small>(41) 99215-1906</small></div>
+ <button class="zapbtn" id="zapBtn" aria-label="falar no WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7 0-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></button>
+</div>
 <div id="layer"></div>
 <div id="toast" class="toast" hidden></div>
 
@@ -285,10 +309,10 @@ footer{background:var(--ink);color:#ddd}
 const P=[
 ["espelho-tomada","Espelho de tomada ondulado","quarto",34.9,"Espelho de tomada com borda ondulada e listras pastel. Confira se a sua tomada é do padrão 4×2 antes de comprar.",[["Pastel","#ffd1e3"],["Rosa","#f4a7c3"],["Azul","#8ec5ea"]],1,60],
 ["funky-retro-pop-shelf","Prateleira retrô de bolinhas","quarto",89.9,"Prateleira de parede com moldura arredondada, fundo de bolinhas e prateleiras xadrez.",[["Roxo e verde","#7b4fc9"],["Rosa e branco","#f4a7c3"]],0,380],
-["mini-retro-tv","Mini TV retrô","quarto",59.9,"Mini televisão com antena, de enfeite. Fica linda na estante.",[["Laranja","#f59a3c"],["Rosa","#f4a7c3"]],1,120],
+["mini-retro-tv","Mini TV retrô","quarto",59.9,"Mini TV retrô impressa em 3D, com antena. Objeto 3D de decoração que fica lindo na estante.",[["Laranja","#f59a3c"],["Rosa","#f4a7c3"]],1,120],
 ["happy-pill","Quadro cápsula happy","quarto",49.9,"Cápsula gigante “happy 100mg” para pendurar na parede.",[["Amarelo e branco","#f7d84a"],["Rosa e branco","#f4a7c3"]],0,150],
 ["porta-canecas","Porta-canecas flor","quarto",69.9,"Árvore com base de flor e 6 galhos para pendurar suas canecas.",[["Rosa","#f4a7c3"],["Roxo","#7b4fc9"],["Verde","#8fcf5a"]],1,320],
-["lollipop-swirl-coaster","Porta-copos pirulito","quarto",22.9,"Porta-copos em espiral de pirulito, em duas cores.",[["Rosa e branco","#f4a7c3"],["Roxo e branco","#7b4fc9"],["Azul e branco","#8ec5ea"]],1,40],
+["lollipop-swirl-coaster","Porta-copos pirulito","quarto",22.9,"Porta-copos 3D em espiral de pirulito, impresso em duas cores.",[["Rosa e branco","#f4a7c3"],["Roxo e branco","#7b4fc9"],["Azul e branco","#8ec5ea"]],1,40],
 ["wibble-laptop-stand","Suporte de notebook ondulado","mesa",54.9,"Suporte vertical ondulado. Escolha o vão pela espessura do notebook fechado (de 13 a 25 mm).",[["Branco","#f4f1ea"],["Azul","#8ec5ea"],["Rosa","#f4a7c3"],["Azul escuro","#2f4f8f"]],1,180],
 ["suporte-fone","Suporte de headphone ondulado","mesa",64.9,"Suporte de headphone com base em ondas. Deixa a mesa organizada e bonita.",[["Roxo e rosa","#7b4fc9"],["Verde e rosa","#8fcf5a"]],0,220],
 ["suporte-celular","Suporte de celular ondulado","mesa",24.9,"Suporte de celular em forma de onda, pra assistir aula e série.",[["Branco","#f4f1ea"],["Azul","#8ec5ea"],["Rosa","#f4a7c3"],["Rosa claro","#ffd1e3"]],1,60],
@@ -297,14 +321,14 @@ const P=[
 ["bubble-lipstick-holder","Porta-batom de bolhas","beleza",39.9,"Porta-batom de bolhas com alça. Tamanhos P, M e G.",[["Rosa","#f4a7c3"],["Azul claro","#bfe1ff"],["Branco","#f4f1ea"],["Rosa claro","#ffd1e3"]],1,90],
 ["kit-lacos","Potinhos linha laços","beleza",29.9,"Potinhos com laços em relevo para algodão, cotonete, batom e escova de dente.",[["Rosa claro","#ffd1e3"],["Branco","#f4f1ea"],["Azul claro","#bfe1ff"]],0,80],
 ["potes-ada-k","Pote florzinha com alça","beleza",34.9,"Pote em formato de flor, com tampa e alça.",[["Azul e rosa","#8ec5ea"],["Verde e rosa","#8fcf5a"],["Laranja e rosa","#f59a3c"]],1,90],
-["chaveiro-instax","Chaveiro câmera instantânea","chaveiros",19.9,"Chaveiro em formato de câmera instantânea.",[["Rosa","#f4a7c3"],["Azul","#8ec5ea"],["Branco","#f4f1ea"],["Rosa claro","#ffd1e3"]],1,15],
+["chaveiro-instax","Chaveiro câmera instantânea","chaveiros",19.9,"Chaveiro 3D em formato de câmera instantânea, leve e resistente.",[["Rosa","#f4a7c3"],["Azul","#8ec5ea"],["Branco","#f4f1ea"],["Rosa claro","#ffd1e3"]],1,15],
 ["chaveiro-margarida","Chaveiro margarida abridor","chaveiros",17.9,"Chaveiro de margarida que também abre lata.",[["Branco e rosa","#f4f1ea"],["Rosa","#f4a7c3"],["Amarelo","#f7d84a"],["Roxo","#7b4fc9"]],1,12],
 ["brinco-fita-cassete","Brinco fita cassete","chaveiros",24.9,"Par de brincos de fita cassete, leves de verdade.",[["Rosa e branco","#f4a7c3"],["Azul e branco","#8ec5ea"],["Rosa escuro","#e0559a"]],0,8],
 ["peixe-abridor","Chaveiro peixinho abridor","chaveiros",17.9,"Chaveiro de peixinho que abre lata sem estragar a unha.",[["Rosa e amarelo","#e0559a"],["Roxo e amarelo","#7b4fc9"],["Verde e amarelo","#8fcf5a"]],1,12],
 ["flip-phone-card-holder","Porta-cartão celular flip","chaveiros",39.9,"Porta-cartão em formato de celular flip, com ímã. Cabe photocard e polaroid.",[["Branco e azul","#8ec5ea"],["Branco e rosa","#f4a7c3"]],1,50],
 ["keycaps-pastel","Kit 16 keycaps pastel","games",79.9,"16 keycaps fofas para teclado mecânico, encaixe MX: coração, flor, morango, laço, estrela e mais.",[["Pastel","#ffd1e3"]],0,60]];
-const CAT=[["quarto","quarto","prateleiras e espelhos de tomada","funky-retro-pop-shelf"],["mesa","mesa e setup","suportes que liberam a mesa","wibble-laptop-stand"],["beleza","beleza","bancada organizada e fofa","bubble-lipstick-holder"],["chaveiros","chaveiros e acessórios","úteis e fofos ao mesmo tempo","chaveiro-instax"],["games","games","keycaps com personalidade","keycaps-pastel"]];
-const FAQ=[["Quanto tempo demora?","Pronta entrega sai em até 2 dias úteis. Sob encomenda, a produção leva até 5 dias úteis. Depois soma o prazo do frete, que aparece antes de você pagar."],["Vocês entregam no Brasil todo?","Sim. Os pedidos saem de Curitiba (PR) pelos Correios, PAC ou SEDEX, com código de rastreio. O frete é calculado pelo CEP no carrinho."],["Como eu pago?","Pix ou cartão em até 3x sem juros, pelo Mercado Pago, dentro do site."],["Do que é feito?","PLA, um plástico de origem vegetal (amido de milho ou cana). É leve e firme, mas não gosta de calor forte: nada de carro no sol nem lava-louças."],["A peça vem lisa?","Impressão 3D tem linhas finas de camada. Faz parte do charme. As cores podem variar um pouco da foto."],["E se chegar quebrado?","Manda uma foto em até 7 dias e a gente reimprime ou devolve o dinheiro."],["Posso trocar ou devolver?","Sim, em até 7 dias depois de receber, pelo direito de arrependimento do Código de Defesa do Consumidor."]];
+const CAT=[["quarto","decoração de quarto","prateleiras e espelhos de tomada em 3D","funky-retro-pop-shelf"],["mesa","mesa e setup","suportes impressos em 3D","wibble-laptop-stand"],["beleza","beleza","organizadores 3D pra maquiagem","bubble-lipstick-holder"],["chaveiros","chaveiros e acessórios","chaveiros 3D úteis e fofos","chaveiro-instax"],["games","games","keycaps impressas em 3D","keycaps-pastel"]];
+const FAQ=[["Quanto tempo demora a entrega do meu pedido?", "Peça 3D de pronta entrega sai em até 2 dias úteis. Peça sob encomenda leva até 5 dias úteis para ser impressa. Depois disso conta o prazo dos Correios, que aparece no carrinho antes de você pagar."], ["Vocês entregam no Brasil todo?", "Sim. Todos os pedidos saem de Curitiba (PR) pelos Correios, por PAC ou SEDEX, com código de rastreio."], ["Como eu calculo o frete?", "No carrinho, digite seu CEP e escolha PAC ou SEDEX. O valor e o prazo aparecem na hora."], ["Quais são as formas de pagamento?", "Pix com 5% de desconto ou cartão de crédito em até 3x sem juros, pelo Mercado Pago, dentro do próprio site."], ["A peça 3D vem lisa?", "A impressão 3D monta a peça em camadas bem finas, então dá para ver linhas suaves de perto. É uma característica de todo objeto impresso em 3D, não um defeito."], ["Do que é feito o produto 3D?", "Nossos objetos 3D são impressos em PLA, um plástico de origem vegetal (amido de milho ou cana). É leve e firme, mas não gosta de calor forte: evite deixar no carro ao sol ou lavar na lava-louças."], ["A cor da peça 3D é igual à da foto?", "É bem parecida, mas pode variar um pouco por causa da luz da foto e da tela do celular."], ["Posso pedir uma peça 3D personalizada?", "Chama a gente no WhatsApp (41) 99215-1906 e conta o que você imaginou. A gente responde se dá para imprimir e quanto fica."], ["O que eu faço se minha peça 3D chegar quebrada?", "Manda uma foto pelo WhatsApp em até 7 dias depois de receber. A gente imprime de novo ou devolve o seu dinheiro."], ["Posso trocar ou devolver meu pedido?", "Sim, em até 7 dias depois de receber, pelo direito de arrependimento do Código de Defesa do Consumidor."], ["Como eu acompanho meu pedido?", "Pelo código de rastreio que chega no seu e-mail assim que a peça é postada nos Correios."]];
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}),G=id=>P.find(p=>p[0]===id);
 let shown=8,cat="",max=0,sel={},cart=[],frete=null,cepOk="";
@@ -346,6 +370,8 @@ document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(!t
  if(d.pay){openCk(2,d.pay);return}
  if(t.id==="payOk"){done();return}
  if(t.id==="goCk"){if(frete!=null)openCk(1);return}
+ if(t.id==="zapBtn"){$("#zapbox").hidden=!$("#zapbox").hidden;return}
+ if(t.id==="zapX"){$("#zapbox").hidden=true;try{localStorage.setItem("cp_zap","1")}catch(e){}return}
  if(t.id==="moreBtn"){shown+=8;grid();return}
  if(t.id==="copyCp"){navigator.clipboard?.writeText("PATINHO").then(()=>toast("cupom copiado!"),()=>toast("cupom: PATINHO"));return}
  if(t.id==="cartBtn"){openCart();return}
@@ -361,5 +387,7 @@ document.addEventListener("submit",e=>{e.preventDefault();const f=e.target;
 document.addEventListener("input",e=>{if(e.target.id==="newsZap"){const v=e.target.value.replace(/\D/g,"").slice(0,11);e.target.value=v.length>6?`(${v.slice(0,2)}) ${v.slice(2,v.length-4)}-${v.slice(-4)}`:v.length>2?`(${v.slice(0,2)}) ${v.slice(2)}`:v}if(e.target.id==="cep"){let v=e.target.value.replace(/\D/g,"").slice(0,8);e.target.value=v.length>5?v.slice(0,5)+"-"+v.slice(5):v}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
 render();saveC();
+let zv=null;try{zv=localStorage.getItem("cp_zap")}catch(e){}
+if(!zv)setTimeout(()=>{if(!$(".drawer")&&!$(".modal"))$("#zapbox").hidden=false},7000);
 }
 </script>
