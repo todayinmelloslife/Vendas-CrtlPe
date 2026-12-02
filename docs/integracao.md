@@ -33,6 +33,13 @@ Uma porta pequena e separada do `api.php`, que **não usa login da equipe** e s�
 
 O pedido é gravado com o mesmo `seq` que a Central já usa. Assim ele aparece na tela de quem estiver com a Central aberta em até 2,5 s, igual a um pedido digitado à mão.
 
+### Fotos: a Central manda, o site só mostra
+- O site **não guarda cópia** de foto nenhuma. Cada foto vem da Central na hora (`loja.php?a=foto&id=…`), pelo campo `fotos` do produto.
+- Trocar a foto na Central gera um arquivo novo com outro id. Assim o endereço da foto no site muda junto, e nenhum navegador nem o Google fica preso na foto antiga. A foto pode ficar em cache por bastante tempo sem risco.
+- Vale também para a ordem das fotos (a 1ª da Central é a capa da loja), para fotos por cor (cada cor é um produto irmão com fotos próprias) e para foto apagada, que some do site.
+- O catálogo do site é relido da Central a cada 1 minuto. Trocou a foto: em até 1 minuto ela aparece na loja.
+- Teste obrigatório antes de publicar: trocar, reordenar e apagar a foto de um produto na Central e conferir a loja.
+
 ### 2. Quando um produto aparece na loja (regra automática)
 Aparece se: `tipo` é produto ou kit · tem **preço** · tem pelo menos **1 foto** · não está na Lixeira.
 Para segurar um produto fora do site, entra um campo novo **"Esconder da loja"** na ficha do produto. É o único campo novo obrigatório; o "categoria do site" é opcional.
