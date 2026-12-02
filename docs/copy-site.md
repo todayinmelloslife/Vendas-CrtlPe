@@ -1,236 +1,259 @@
-# Ctrl Pê — copy e SEO do site de vendas
+# ctrl pê — copy e SEO do site de vendas
 
-> Loja online de impressão 3D, entrega para todo o Brasil, foco em estudantes, compra com carrinho e pagamento no site.
-> Itens entre **[colchetes]** são dados que só vocês têm (preço, prazo, material). Não inventei números nem depoimentos.
+> Loja online de **objetos Y2K impressos em 3D** (decoração, mesa/setup, beleza, chaveiros, games), entrega para todo o Brasil, público estudante, carrinho + Mercado Pago.
+> Baseado no logo do pato e no catálogo real da Central (`catalogo/modelos.json`, 68 modelos).
+> Itens entre **[colchetes]** só vocês sabem (preço, prazo, cupom). Não inventei números nem depoimentos.
 
 ---
 
-## 1. Base da marca (lida do logo)
+## 1. Marca
 
 | | |
 |---|---|
-| **Mascote** | Pato verde-limão, cara de sono/deboche, segurando a tecla "ctrl pê". Lembra o *patinho de borracha* que programador usa pra resolver bug: tem tudo a ver com estudante. Sugestão de nome: **Pê** (ou "Patê"). |
-| **Cores** | Verde-limão neon (~`#A8F20A`), rosa-choque (~`#FF2DB4` / `#FF5CC0` nas ondas), preto do contorno. Branco/creme para respiro. |
-| **Letra** | Minúscula, grossa e arredondada ("ctrl pê"). Títulos sempre em caixa baixa reforçam a marca. |
-| **Tom de voz** | Amigo de faculdade que resolve. Irônico com a vida de estudante (prazo, madrugada, TCC), nunca com o cliente. Frases curtas. Zero "soluções inovadoras". |
-| **Ideia central** | **Ctrl+P é o atalho de imprimir.** A Ctrl Pê é o atalho entre a ideia (ou o arquivo) e a peça na mão. |
+| **Mascote** | Pato verde-limão com cara de sono e deboche, segurando a tecla "ctrl pê". Sugestão de nome: **Pê**. |
+| **Cores** | Verde-limão neon (~`#A8F20A`), rosa-choque (~`#FF2DB4`, ondas em `#FF5CC0`), preto do contorno. Os tons pastel dos produtos (rosa, lilás, azul-bebê) entram nas fotos. |
+| **Letra** | Minúscula, grossa e arredondada. Títulos sempre em caixa baixa. |
+| **Conceito** | **Nostalgia de computador e de quarto dos anos 2000.** O nome é um atalho de teclado, e o catálogo já fala essa língua: keycaps, clipe assistente, mini TV, celular flip, fita cassete, iPod. "ctrl pê" = imprimir aquilo que estava salvo na memória. |
+| **Tom de voz** | Amiga da faculdade com o quarto mais bonito do grupo. Irônica com a vida de estudante (aluguel, provas, quarto pequeno), carinhosa com o cliente. Frases curtas, gírias leves, sem "soluções inovadoras". |
 
-**Promessa (1 frase):** Impressão 3D sem complicação pra quem estuda: escolhe, paga e recebe em casa, em qualquer lugar do Brasil.
+**Promessa:** objetos Y2K impressos em 3D que deixam o quarto, a mesa e a bolsa com a sua cara, por preço de estudante e com entrega em todo o Brasil.
 
 **Slogans para testar:**
-- "deu ctrl pê, tá impresso."
-- "do arquivo pra sua mão."
-- "o atalho pra imprimir em 3D."
-- "seu TCC agradece." (para a página de projetos)
+- "imprima a sua vibe."
+- "nostalgia, agora em 3D."
+- "seu quarto, versão 2003."
+- "deu ctrl pê, virou objeto."
 
 ---
 
 ## 2. Palavras-chave
 
-> Sem ferramenta de volume conectada, então a escolha é por intenção de compra. Vale validar no Google Keyword Planner ou Search Console depois do lançamento.
+> Escolhidas por intenção de compra, porque não tenho ferramenta de volume conectada. Depois do lançamento, confirmar no Search Console.
+> ⚠️ **Não usar nomes de marca de terceiros no SEO** (Sanrio, Ghibli, Office, PlayStation, iPod, Carmed, TDK, Meninas Malvadas). Isso dá problema de marca registrada e pode derrubar anúncio. Nos títulos, descreva o objeto: "keycap de melodia rosa", "capa para console".
 
-**Principal (home):** `impressão 3D online`
-
-**Secundárias, uma por página:**
-
-| Página | Palavra-chave foco | Variações para usar no texto |
+| Página | Palavra-chave foco | Variações no texto |
 |---|---|---|
-| Home | impressão 3D online | loja de impressão 3D, impressão 3D com entrega para todo o Brasil, comprar peça impressa em 3D |
-| Imprima seu arquivo | imprimir arquivo STL | serviço de impressão 3D, impressão 3D sob encomenda, mandar imprimir em 3D |
-| Projetos de faculdade | impressão 3D para TCC | maquete impressa em 3D, protótipo impresso em 3D, impressão 3D para estudantes |
-| Setup e organização | organizador de mesa impresso em 3D | suporte de headset 3D, suporte de celular 3D, acessórios para setup |
-| Geek e presentes | presentes impressos em 3D | miniaturas 3D, chaveiro 3D personalizado, decoração geek |
-| Blog (fase 2) | perguntas de topo | "quanto custa imprimir em 3D", "PLA ou PETG", "como preparar arquivo STL" |
+| Home | **decoração y2k** | objetos y2k, impressão 3D, decoração aesthetic, presentes aesthetic, loja y2k online |
+| Quarto | decoração de quarto aesthetic | prateleira ondulada, espelho de tomada decorado, quadro de parede y2k, decoração anos 2000 |
+| Mesa e setup | setup aesthetic | suporte de notebook vertical, suporte de headphone, suporte de celular, keycaps fofas |
+| Beleza | porta maquiagem aesthetic | porta batom, organizador de maquiagem, porta escova de dente com laço |
+| Chaveiros e acessórios | chaveiro y2k | chaveiro câmera instantânea, chaveiro abridor de lata, brinco fita cassete, porta gloss chaveiro |
+| Games | keycaps fofas | keycap personalizada, painel de console, decoração gamer aesthetic |
+| Presentes | presente aesthetic | presente para amiga, presente criativo até R$ [50], kit presente y2k |
 
-**Regra:** cada página tem **uma** palavra-chave principal no título SEO, no H1, na URL, no primeiro parágrafo e no texto alternativo (alt) da primeira imagem.
+**Regra:** cada página tem **uma** palavra-chave principal no título SEO, no H1, na URL, no primeiro parágrafo e no alt da primeira foto.
 
 ---
 
 ## 3. Mapa do site
 
 ```
-/                                   home
-/loja                               todos os produtos
-/loja/projetos-de-faculdade         categoria
-/loja/setup-e-organizacao           categoria
-/loja/geek-e-presentes              categoria
-/imprima-seu-arquivo                envio de STL (produto especial)
-/produto/{nome-do-produto}          página de produto
+/                                 home
+/loja                             todos os produtos (filtros: coleção, cor, preço)
+/loja/quarto                      categoria
+/loja/mesa-e-setup
+/loja/beleza
+/loja/chaveiros-e-acessorios
+/loja/games
+/presentes                        página de vitrine (curadoria + faixa de preço)
+/produto/{nome}                   página de produto
+/colecao/lacos                    coleções da Central viram páginas sozinhas
 /como-funciona
-/duvidas                            FAQ
-/carrinho  /checkout  /pedido/{n}   compra
+/duvidas
+/carrinho  /checkout  /pedido/{n}
 /sobre
-/blog                               fase 2
 ```
 
-As categorias e os produtos vêm do sistema interno (ver seção 9).
+Produtos, fotos, preços, cores e coleções vêm **da Central** (ver `docs/integracao.md`). As categorias acima são um agrupamento para o site. Sugiro um campo "categoria do site" na ficha do produto.
 
 ---
 
 ## 4. Home
 
-**Título SEO (até 60 caracteres):** `Impressão 3D online para estudantes | Ctrl Pê`
-**Meta description (até 155 caracteres):** `Peças, maquetes e acessórios impressos em 3D com entrega para todo o Brasil. Escolha, pague no site e receba em casa. Feito pra quem estuda.`
+**Título SEO:** `Decoração Y2K e objetos aesthetic impressos em 3D | ctrl pê`
+**Meta description:** `Prateleiras, keycaps, porta-maquiagem e chaveiros Y2K impressos em 3D. Cores pastel, preço de estudante e entrega para todo o Brasil.`
 
-### Faixa de aviso (topo)
-`frete pra todo o brasil · [desconto de primeira compra / cupom estudante]`
+### Faixa do topo
+`frete pra todo o brasil · [cupom de primeira compra]`
 
 ### Hero
-- **H1:** impressão 3D online, do arquivo pra sua mão
-- **Subtítulo:** Maquete do TCC, peça do projeto, organizador da mesa ou aquele presente nerd. Você escolhe, paga no site e o pato imprime. Entrega em todo o Brasil.
+- **H1:** decoração y2k impressa em 3D
+- **Subtítulo:** Objetos com cara de anos 2000 pro seu quarto, sua mesa e sua bolsa. Escolhe a cor, paga no site e recebe em casa.
 - **Botão principal:** ver a loja
-- **Botão secundário:** imprimir meu arquivo
-- **Selo do pato (balão):** "relaxa. eu imprimo."
+- **Botão secundário:** ideias de presente
+- **Balão do pato:** "relaxa. eu imprimo."
 
-### Faixa de confiança (3–4 itens com ícone)
-- **entrega pro brasil todo**: rastreio do envio até a sua porta
-- **pagamento no site**: Pix, cartão [e boleto]
-- **feito sob demanda**: cada peça é impressa pra você
-- **prazo claro**: produção em [X] dias úteis + frete
+### Faixa de confiança
+- **entrega pro brasil todo**, com rastreio
+- **pix ou cartão** pelo Mercado Pago
+- **você escolhe a cor**: cada peça tem várias combinações
+- **feito sob demanda**: produção em [X] dias úteis + frete
 
-### Categorias (cards)
-- **H2:** o que você precisa imprimir hoje?
-- **projetos de faculdade**: maquetes, protótipos e peças pro trabalho que vale nota.
-- **setup e organização**: suporte, organizador e tudo que deixa a mesa de estudo menos caótica.
-- **geek e presentes**: miniaturas, chaveiros e decoração pra quem tem bom gosto (nerd).
-- **imprima seu arquivo**: tem o STL? manda que a gente imprime.
+### Categorias
+- **H2:** escolhe por onde começar
+- **quarto**: prateleiras, espelhos de tomada e quadros pra parede deixar de ser só parede.
+- **mesa e setup**: suporte de notebook, de fone e de celular. A mesa de estudo agradece.
+- **beleza**: porta-batom, porta-maquiagem e a linha laços. Bancada organizada e fofa.
+- **chaveiros e acessórios**: chaveiros que fazem alguma coisa (abrem lata, guardam gloss) e brincos de fita cassete.
+- **games**: keycaps fofas e painéis pro console.
 
-### Mais vendidos (vitrine automática)
-- **H2:** os queridinhos da galera
-- Card: foto · nome · preço · "a partir de" (se tiver variações) · botão **colocar no carrinho**
+### Mais vendidos (automático, a partir dos pedidos da Central)
+- **H2:** os queridinhos
+- Card: foto · nome · bolinhas das cores disponíveis · preço · **colocar no carrinho**
+
+### Bloco "nostalgia"
+- **H2:** saudade de um tempo que você nem viveu direito
+- Texto: Fita cassete, celular de flip, TV de antena, o clipe que aparecia pra ajudar no trabalho da escola. A gente pegou a estética dos anos 2000 e imprimiu em 3D, camada por camada, em cores pastel. Fica lindo no quarto, na mesa e no seu feed.
 
 ### Como funciona
-- **H2:** como funciona a impressão 3D da ctrl pê
-1. **escolhe**: um produto da loja ou manda seu arquivo.
-2. **paga**: no site, com Pix ou cartão. Sem orçamento por mensagem, sem esperar resposta.
-3. **a gente imprime**: sua peça entra na fila de produção na hora.
-4. **chega em casa**: você recebe o código de rastreio por e-mail.
+- **H2:** como sua peça chega até você
+1. **escolhe** o objeto e a cor.
+2. **paga** com Pix ou cartão, sem precisar chamar ninguém no direct.
+3. **a gente imprime**: o pedido entra direto na nossa fila de produção.
+4. **chega em casa**, com código de rastreio no seu e-mail.
 
-### Bloco "para estudantes"
-- **H2:** feito por quem também já virou a noite no projeto
-- Texto: A gente sabe como é: o prazo é amanhã e a maquete ainda é um arquivo no notebook. A Ctrl Pê nasceu pra encurtar esse caminho. Impressão 3D com preço de estudante, prazo que cabe no calendário e ninguém te olhando torto porque você "só precisa de uma pecinha".
-- Botão: **ver projetos de faculdade**
+### Bloco estudante
+- **H2:** feito pra quem mora em quarto de 9 m²
+- Texto: Quarto pequeno, república, kitnet, mesa dividida com a impressora da faculdade. Nossos objetos são pequenos, leves e úteis, e cabem no orçamento de quem ainda depende do vale-refeição. [Cupom estudante: X]
+- Botão: **ver até R$ [50]**
 
-### Imprima seu arquivo (chamada)
-- **H2:** já tem o arquivo STL? aperta o pê.
-- Texto: Envie seu modelo, escolha material, cor e tamanho e veja o preço [na hora / em até X horas]. Ideal pra protótipo, peça de reposição e trabalho de faculdade.
-- Botão: **enviar meu arquivo**
+### Presentes
+- **H2:** presente que ninguém mais vai dar igual
+- Texto: Chaveiro, keycap ou porta-batom na cor favorita de quem vai ganhar. Original, barato e com cara de que você pensou nisso há semanas.
+- Botão: **ideias de presente**
 
 ### Prova social
-- **H2:** quem imprimiu, aprovou
-- [Depoimentos reais com nome, curso e foto da peça. Enquanto não tiver: mostre o feed do Instagram ou fotos reais das peças.]
+- **H2:** quem comprou, postou
+- [Fotos de clientes do Instagram e depoimentos reais. Enquanto não tiver: o feed do Instagram.]
 
-### Dúvidas (5 da FAQ, ver seção 7)
+### Dúvidas (5 da FAQ)
 
 ### Chamada final
-- **H2:** bora tirar a ideia do arquivo?
+- **H2:** bora dar ctrl pê no seu quarto?
 - Botão: **ver a loja**
 
 ### Rodapé
-Links das categorias · Como funciona · Dúvidas · Trocas e devoluções · Política de privacidade · Termos · Instagram · e-mail · CNPJ [obrigatório em loja online] · formas de pagamento.
+Categorias · Como funciona · Dúvidas · Trocas e devoluções · Privacidade · Termos · Instagram · TikTok · e-mail · **CNPJ** [obrigatório em loja online] · selo Mercado Pago.
 
 ---
 
-## 5. Categorias (texto de topo + texto de rodapé)
+## 5. Categorias
 
-Cada categoria tem um **texto curto em cima** (para a pessoa) e um **texto maior embaixo dos produtos** (para o Google), assim a vitrine não fica empurrada para baixo.
+Cada uma tem um texto curto em cima, para a pessoa, e um texto mais longo depois dos produtos, para o Google.
 
-### Projetos de faculdade
-- **Título SEO:** `Impressão 3D para TCC, maquetes e protótipos | Ctrl Pê`
-- **Meta:** `Maquetes, protótipos e peças impressas em 3D para TCC e trabalhos de faculdade. Pague no site e receba em todo o Brasil.`
-- **H1:** impressão 3D para TCC e projetos de faculdade
-- **Topo:** Maquete de arquitetura, protótipo de engenharia, peça de design: imprime aqui e apresenta com orgulho.
-- **Rodapé (SEO):**
-  - **H2:** maquete impressa em 3D: mais precisão, menos cola quente
-  - **H2:** protótipo impresso em 3D para testar antes de apresentar
-  - **H2:** qual material escolher para o seu projeto? *(PLA: mais barato e bom acabamento; PETG: mais resistente; [outros que vocês usam])*
-  - **H2:** prazo apertado? *(produção + frete, e como planejar a data)*
+### Quarto
+- **Título SEO:** `Decoração de quarto aesthetic e Y2K | ctrl pê`
+- **Meta:** `Prateleiras onduladas, espelhos de tomada, quadros e mini TV retrô impressos em 3D. Escolha a cor e receba em todo o Brasil.`
+- **H1:** decoração de quarto aesthetic
+- **Topo:** Pequenas mudanças, quarto novo. Começa pelo espelho da tomada, a gente sabe que você já reparou nele.
+- **Rodapé SEO (H2):** como montar um quarto y2k com pouco espaço · prateleira ondulada: onde colocar · espelho de tomada: confira o padrão antes de comprar *(4×2 brasileiro × modelo americano: isso evita devolução)*
 
-### Setup e organização
-- **Título SEO:** `Organizador de mesa e acessórios impressos em 3D | Ctrl Pê`
-- **H1:** organizadores e acessórios 3D para o seu setup
-- **Topo:** Cabo pra lá, fone pra cá, celular caindo. Resolve com peças pensadas pra mesa de quem estuda.
+### Mesa e setup
+- **Título SEO:** `Setup aesthetic: suportes e acessórios de mesa | ctrl pê`
+- **H1:** acessórios para um setup aesthetic
+- **Topo:** Notebook em pé, fone no lugar, celular à vista. Mais espaço pra estudar (ou fingir).
+- **Rodapé SEO (H2):** suporte de notebook vertical: como escolher o tamanho *(medir a espessura do notebook fechado e escolher o vão de 13 a 25 mm)* · keycaps fofas: servem no meu teclado? *(encaixe MX)*
 
-### Geek e presentes
-- **Título SEO:** `Presentes e miniaturas impressos em 3D | Ctrl Pê`
-- **H1:** presentes e miniaturas impressos em 3D
-- **Topo:** Pra dar de presente ou pra deixar na prateleira. A gente não julga quantos você vai levar.
+### Beleza
+- **Título SEO:** `Porta-maquiagem e porta-batom aesthetic | ctrl pê`
+- **H1:** organizadores de maquiagem aesthetic
+- **Topo:** Bolhas, laços e cores pastel. A bancada mais bonita do grupo vai ser a sua.
 
-### Imprima seu arquivo
-- **Título SEO:** `Imprimir arquivo STL online com entrega no Brasil | Ctrl Pê`
-- **H1:** imprima seu arquivo STL online
-- **Topo:** Envie o arquivo, escolha material, cor e escala, pague e pronto.
-- **Passo a passo na página:** formatos aceitos (STL, [OBJ, 3MF]) · tamanho máximo [X × Y × Z cm] · como o preço é calculado (material + tempo de impressão) · o que fazer se o arquivo tiver erro.
+### Chaveiros e acessórios
+- **Título SEO:** `Chaveiros Y2K e acessórios impressos em 3D | ctrl pê`
+- **H1:** chaveiros y2k
+- **Topo:** Chaveiro que abre lata, que guarda o gloss, que parece câmera. Útil e fofo ao mesmo tempo.
 
----
+### Games
+- **Título SEO:** `Keycaps fofas e acessórios gamer aesthetic | ctrl pê`
+- **H1:** keycaps fofas e acessórios gamer
+- **Topo:** Teclado mecânico merece personalidade.
 
-## 6. Página de produto (modelo)
-
-- **Título SEO:** `{Nome do produto} impresso em 3D | Ctrl Pê`
-- **Meta:** `{Benefício em 1 frase}. Feito sob demanda em {material}, entrega para todo o Brasil.`
-- **H1:** {nome do produto}
-- **Linha de apoio (1 frase):** para que serve e para quem.
-- **Preço** + parcelamento + "no Pix: R$ X".
-- **Variações:** cor · material · tamanho.
-- **Prazo:** "produção em [X] dias úteis + frete" e calculadora de CEP.
-- **Botão:** colocar no carrinho
-- **Descrição (3 blocos curtos):** o que é · por que é bom · medidas e material.
-- **Ficha técnica:** material, dimensões, peso, cor, acabamento, cuidados.
-- **Aviso honesto:** "Peças impressas em 3D têm linhas de camada visíveis. É assim que nasce, não é defeito." (evita reclamação e devolução)
-- **Relacionados:** "quem levou esse também levou".
-
-Esses campos precisam existir no **sistema interno** para irem sozinhos ao site (ver seção 9).
+### Presentes
+- **Título SEO:** `Presente aesthetic criativo e barato | ctrl pê`
+- **H1:** presentes aesthetic
+- Blocos por preço: **até R$ [30]** · **até R$ [60]** · **kits**. Blocos por pessoa: **pra amiga skincare**, **pra quem joga**, **pra quem acabou de mudar**.
 
 ---
 
-## 7. FAQ (vira dados estruturados `FAQPage` no Google)
+## 6. Página de produto (o texto vem da Central)
 
-1. **Quanto tempo demora?** Produção em [X] dias úteis + prazo do frete para o seu CEP. O prazo total aparece antes de você pagar.
-2. **Vocês entregam no Brasil todo?** Sim, via [Correios / transportadora], com código de rastreio.
-3. **Quais formas de pagamento?** Pix, cartão de crédito em até [X]x [e boleto].
-4. **Posso imprimir meu próprio arquivo?** Sim, na página *Imprima seu arquivo*. Aceitamos [STL, OBJ, 3MF].
-5. **Qual material vocês usam?** [PLA, PETG…] e o que cada um aguenta.
-6. **A peça vem lisa?** Impressão 3D tem linhas de camada. Para acabamento liso, veja a opção [lixada/pintada], se houver.
-7. **Tem desconto para estudante?** [Sim, com o cupom X / e-mail institucional.]
-8. **E se chegar quebrado?** Mande uma foto em até [7] dias e a gente reimprime ou devolve o dinheiro.
-9. **Posso trocar ou devolver?** Produto da loja: 7 dias (Código de Defesa do Consumidor). Peça feita a partir do seu arquivo: só em caso de defeito.
-10. **Como acompanho meu pedido?** Pelo e-mail de confirmação ou em *Meus pedidos*.
+| Campo no site | Vem de (Central) |
+|---|---|
+| Nome (H1) | `nome` |
+| Título SEO | `{nome} impresso em 3D \| ctrl pê` |
+| Meta description | 1ª frase da `descricao` + "Escolha a cor e receba em todo o Brasil." |
+| Preço | `preco` (produto sem preço **não aparece** no site) |
+| Cores (bolinhas) | produtos irmãos do mesmo `grupo` (`corNome`, `corHex`, foto de cada cor) |
+| Fotos | `fotos` |
+| Descrição | `descricao` |
+| Medidas / peso | `dimensoes` / `peso` (o peso também entra no cálculo do frete) |
+| Disponibilidade | estoque pronto − reservado > 0 → **"pronto pra envio"**; senão → **"feito sob encomenda: [X] dias úteis"** |
+| Coleção | `colecao` (link para `/colecao/...`) |
+
+**Textos fixos em toda página de produto:**
+- Botão: **colocar no carrinho**
+- Abaixo do preço: "no Pix: R$ X · ou em até [X]x no cartão"
+- Frete: "calcule o frete: [CEP] **calcular**"
+- Aviso honesto: "Impressão 3D tem linhas finas de camada: é o charme, não defeito. Cores podem variar um pouco da foto."
+- Para produtos de encaixe (espelho de tomada, suporte de notebook, keycap): **"confira antes de comprar"** com o guia de medida.
+- Relacionados: "combina com" (mesma coleção).
 
 ---
 
-## 8. Textos curtos da compra (microcopy)
+## 7. FAQ (vira `FAQPage` no Google)
+
+1. **Quanto tempo demora?** Pronta entrega sai em [X] dias úteis. Sob encomenda: produção em [X] dias úteis. Depois soma o frete. O prazo total aparece antes de pagar.
+2. **Vocês entregam no Brasil todo?** Sim, com rastreio. O frete é calculado pelo CEP no carrinho.
+3. **Como eu pago?** Pix ou cartão em até [X]x, pelo Mercado Pago, dentro do site.
+4. **Do que é feito?** [PLA], um plástico de origem vegetal (amido de milho ou cana). É leve e firme, mas não gosta de calor forte: nada de carro no sol nem lava-louças.
+5. **A peça vem lisa?** Impressão 3D tem linhas de camada bem finas. Faz parte do processo.
+6. **O espelho de tomada serve na minha casa?** Confira o padrão (4×2 brasileiro ou americano) no guia da página do produto.
+7. **Qual suporte de notebook eu compro?** Meça a espessura do notebook fechado e escolha o vão mais próximo, para cima.
+8. **E se chegar quebrado?** Mande foto em até [7] dias e a gente reimprime ou devolve o dinheiro.
+9. **Posso trocar ou devolver?** Sim, em até 7 dias depois de receber (direito de arrependimento do Código de Defesa do Consumidor).
+10. **Tem desconto pra estudante?** [Sim: cupom X / não por enquanto.]
+11. **Como acompanho meu pedido?** Pelo link no e-mail de confirmação.
+
+---
+
+## 8. Textos curtos da compra
 
 | Onde | Texto |
 |---|---|
-| Carrinho vazio | "seu carrinho tá mais vazio que a geladeira do fim do mês." → **ver a loja** |
-| Produto adicionado | "foi pro carrinho! 🦆" |
+| Carrinho vazio | "seu carrinho tá mais vazio que a geladeira da república." → **ver a loja** |
+| Adicionou | "foi pro carrinho! 🦆" |
+| Cor esgotada | "essa cor é sob encomenda: +[X] dias" |
 | Botão do carrinho | finalizar compra |
 | Checkout | "falta pouco. só precisamos saber pra onde mandar." |
 | Pix gerado | "copia o código e paga no app do banco. a gente confirma sozinho." |
-| Pagamento aprovado | "pago! seu pedido #[n] já entrou na fila da impressora." |
-| Pagamento recusado | "o banco não liberou dessa vez. tenta outro cartão ou paga no Pix." |
-| Página 404 | "essa página não foi impressa." → **voltar pra home** |
+| Pago | "pago! o pedido #[PED-0000] já entrou na fila da impressora." |
+| Recusado | "o banco não liberou dessa vez. tenta outro cartão ou paga no Pix." |
+| 404 | "essa página não foi impressa." → **voltar pra home** |
 | Newsletter | "cupom de [X]% na primeira compra. sem spam, palavra de pato." |
 
 ---
 
-## 9. SEO técnico (para quando montarmos o site)
+## 9. SEO técnico
 
-- URLs curtas, em português, sem acento: `/produto/suporte-de-headset`.
-- Dados estruturados: `Organization`, `Product` + `Offer` (preço, estoque) em cada produto, `BreadcrumbList`, `FAQPage`.
-- `sitemap.xml` gerado **automaticamente** a partir dos produtos do sistema interno; produto desativado sai do sitemap.
-- Fotos em WebP, com `alt` descritivo ("suporte de headset impresso em 3D verde-limão").
-- Site rápido no celular (a maioria dos estudantes vai comprar pelo celular).
-- Open Graph: o pato no fundo rosa como imagem padrão de compartilhamento.
-- Google Search Console + Google Merchant Center (produtos aparecendo na aba Shopping de graça).
+- URL sem acento, gerada do nome: `/produto/porta-batom-bolhas-g`. Se o nome mudar na Central, a URL antiga redireciona (301).
+- Dados estruturados: `Organization`, `Product` + `Offer` (preço, disponibilidade) em cada produto, `BreadcrumbList`, `FAQPage`.
+- `sitemap.xml` automático: produto novo na Central entra, produto excluído sai.
+- Fotos em WebP com `alt` gerado do nome + cor ("porta-batom de bolhas rosa impresso em 3D").
+- Site leve no celular (o público compra pelo celular, vindo do Instagram e do TikTok).
+- Open Graph: o pato no rosa como imagem padrão; em produto, a foto do produto.
+- Google Search Console + Merchant Center (produtos aparecendo na aba Shopping de graça).
 
 ---
 
-## 10. O que eu preciso de vocês
+## 10. ⚠️ Antes de lançar
 
-- [ ] Preços, prazo de produção, materiais e cores disponíveis.
-- [ ] Frete: Correios, Melhor Envio ou outro?
-- [ ] Política de troca e de cupom/desconto de estudante.
-- [ ] Fotos reais das peças (ou pelo menos de 5–10 produtos).
-- [ ] CNPJ e e-mail de contato para o rodapé.
-- [ ] Nome do mascote (sugestão: **Pê**).
+- **Licença dos modelos 3D:** muitos modelos do catálogo são de outros criadores (MakerWorld e outros). Vários sites só permitem uso **não comercial**, e vender pode dar remoção da loja ou processo. Para cada modelo, confiram se a licença permite venda ou se precisam de uma assinatura comercial do criador.
+- **Personagens e marcas** (My Melody, Fuligem, Clippy, Burn Book, painel de PS5, iPod, Carmed): vender produto com personagem ou marca de outros sem licença é arriscado. Mesmo que fiquem na loja, não usem esses nomes no título nem no anúncio.
+
+## 11. O que preciso de vocês
+- [ ] Prazo de produção e de pronta entrega.
+- [ ] Parcelamento e cupom de estudante.
+- [ ] CNPJ, e-mail e @ das redes (rodapé).
+- [ ] Política de troca (prazo para avisar de peça quebrada).
+- [ ] Domínio da loja (ex.: `ctrlpe.com.br`).
