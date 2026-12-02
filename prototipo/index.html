@@ -1,0 +1,356 @@
+<title>Loja ctrl pê</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@600;700&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: loja online de objetos y2k, divertida mas organizada
+   IDEA e-commerce branco com a energia do logo: pato verde-limão, rosa-choque, contorno preto; acentos das referências (céu com morros, janelas, figurinhas)
+   PICTURE no hero, um cartão-janela com céu e morros, o pato como figurinha e produtos reais flutuando
+   COLOUR branco dominante, preto, verde-limão #b4f50f, rosa-choque #ff2db4, rosa claro #ffe3f3
+   TYPE Anton (títulos altos, como as referências) + DM Sans; Fredoka no nome; Silkscreen só em etiquetas pequenas
+   LAYOUT laptop: texto à esquerda, janela do céu à direita; celular: texto, janela, botões */
+:root{color-scheme:light;--bg:#fff;--ink:#111;--mut:#5d5d66;--line:#111;--lime:#b4f50f;--lime2:#e6ffad;--pink:#ff2db4;--pink2:#ffe3f3;--sky:#3c86e6;--soft:#f6f6f2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+img{display:block}
+.w{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.h{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.01em;margin:0}
+.h2{font-size:clamp(38px,5.4vw,64px);color:var(--pink)}
+.px{font-family:Silkscreen,monospace;font-size:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border:2px solid var(--line);border-radius:999px;background:var(--lime);font-weight:700;text-decoration:none;color:var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.k{background:var(--ink);color:#fff;box-shadow:3px 3px 0 var(--pink)}
+.btn.w2{background:#fff}
+.btn:focus-visible,.chip:focus-visible,.ic:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.top{background:var(--ink);color:var(--lime);text-align:center;padding:8px 16px;font-size:14px;font-weight:500}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#fff;border-bottom:2px solid var(--ink)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#fff;z-index:21}
+.hd{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);object-fit:cover}
+.logo b{font-family:Fredoka,sans-serif;font-size:26px;letter-spacing:-.02em}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:500}
+nav a:hover{background:var(--pink2)}
+.ic{position:relative;display:grid;place-items:center;width:48px;height:48px;border:2px solid var(--ink);border-radius:50%;background:#fff}
+.ic span{position:absolute;top:-6px;right:-6px;min-width:22px;height:22px;padding:0 5px;border-radius:11px;background:var(--pink);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;border:2px solid var(--ink)}
+.ic span:empty{display:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(52px,7.4vw,104px);color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--pink)}
+.hero p{font-size:18px;max-width:34em;color:#2b2b33;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.win{border:2px solid var(--ink);border-radius:18px;overflow:hidden;background:#fff;box-shadow:6px 6px 0 var(--ink)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:var(--lime);border-bottom:2px solid var(--ink)}
+.bar.p{background:var(--pink);color:#fff}
+.dots{display:flex;gap:6px}.dots i{width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);background:#fff}
+.sky{position:relative;aspect-ratio:5/4;background:linear-gradient(#2f74d8,#9fd0ff 62%)}
+.sky svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.pol{position:absolute;background:#fff;padding:7px 7px 26px;border:2px solid var(--ink);border-radius:6px;box-shadow:4px 4px 0 rgba(0,0,0,.25);width:30%}
+.pol img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px}
+.pol small{position:absolute;bottom:5px;left:0;right:0;text-align:center;font-weight:700;font-size:12px}
+.duck{position:absolute;left:34%;top:18%;width:36%;border-radius:50%;border:4px solid #fff;outline:2px solid var(--ink);transform:rotate(-8deg);box-shadow:5px 5px 0 rgba(0,0,0,.25)}
+.stk{position:absolute;pointer-events:none}
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(28px,4vw,48px)}
+.trust div{display:flex;gap:12px;align-items:center;padding:14px;border:2px solid var(--ink);border-radius:14px;background:var(--soft)}
+.trust svg{flex:none;width:36px;height:36px}
+.trust b{display:block;line-height:1.2}.trust small{color:var(--mut)}
+.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:28px}
+.cat{position:relative;border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff;text-align:left;padding:0;transition:transform .15s}
+.cat:hover{transform:translateY(-3px) rotate(-.6deg)}
+.cat img{width:100%;aspect-ratio:1;object-fit:cover;border-bottom:2px solid var(--ink)}
+.cat div{padding:12px 14px}.cat b{font-size:17px;display:block}.cat small{color:var(--mut)}
+.cat .fold{position:absolute;top:10px;left:10px;width:40px}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.chip{min-height:42px;padding:0 16px;border:2px solid var(--ink);border-radius:999px;background:#fff;font-weight:500}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--lime)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{display:flex;flex-direction:column;border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:#fff}
+.card .ph{position:relative;background:var(--pink2);border:0;padding:0;border-bottom:2px solid var(--ink)}
+.card .ph img{width:100%;aspect-ratio:1;object-fit:cover;mix-blend-mode:multiply}
+.tag{position:absolute;top:10px;left:10px;padding:3px 8px;border:2px solid var(--ink);border-radius:999px;background:#fff;font-size:12px;font-weight:700}
+.tag.ok{background:var(--lime)}
+.card .bd{display:flex;flex-direction:column;gap:8px;padding:12px 14px 14px;flex:1}
+.card h3{margin:0;font-size:17px;line-height:1.25}
+.sw{display:flex;flex-wrap:wrap;gap:6px}
+.sw button{width:24px;height:24px;border-radius:50%;border:2px solid #fff;outline:2px solid #bbb;padding:0}
+.sw button[aria-pressed=true]{outline:2px solid var(--ink)}
+.pr{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-top:auto}
+.pr b{font-size:20px;white-space:nowrap}.pr small{color:var(--mut);white-space:nowrap}
+.add{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--lime);font-weight:700}
+.add:hover{background:var(--ink);color:var(--lime)}
+.pinkb{background:var(--pink);color:#fff;border-block:2px solid var(--ink)}
+.nost{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.nost .h2{color:#fff}
+.nost p{font-size:18px;max-width:32em}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tiles img{width:100%;aspect-ratio:1;object-fit:cover;border:2px solid var(--ink);border-radius:12px;background:#fff}
+.tiles img:nth-child(2){transform:translateY(18px) rotate(2deg)}.tiles img:nth-child(4){transform:rotate(-3deg)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.box{border:2px solid var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:14px;align-items:start}
+.box h3{font-size:clamp(30px,3.6vw,44px)}
+.box p{margin:0;max-width:30em}
+.box.l{background:var(--lime)}.box.k{background:var(--ink);color:#fff}.box.k h3{color:var(--pink)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px;counter-reset:s}
+.step .bar{font-size:13px}
+.step .in{padding:16px}
+.step svg{width:54px;height:54px}
+.step b{display:block;font-size:18px;margin:8px 0 4px}
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,60px)}
+details{border:2px solid var(--ink);border-radius:14px;margin-bottom:10px;background:#fff}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details[open]{background:var(--soft)}
+details p{margin:0;padding:0 16px 16px}
+.news{background:var(--lime);border-block:2px solid var(--ink)}
+.news .w{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.news form{display:flex;gap:10px;flex-wrap:wrap;flex:1;max-width:520px}
+input,select{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;width:100%}
+.news input{flex:1;min-width:200px;width:auto}
+footer{background:var(--ink);color:#ddd}
+.ft{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px}
+.ft h4{color:var(--lime);margin:0 0 10px;font-size:15px}
+.ft a{display:block;text-decoration:none;padding:3px 0}.ft a:hover{color:var(--pink)}
+.ft .logo b{color:#fff}
+.pay{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.pay span{border:1px solid #555;border-radius:6px;padding:3px 8px;font-size:13px}
+.legal{border-top:1px solid #333;margin-top:28px;padding-top:16px;font-size:13px;color:#999;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.veil{position:fixed;inset:0;background:rgba(17,17,17,.45);z-index:40}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);z-index:41;background:#fff;border-left:2px solid var(--ink);display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom,0px)}
+.drawer .bar{padding-top:calc(10px + env(safe-area-inset-top,0px))}
+.x{width:36px;height:36px;border:2px solid var(--ink);border-radius:50%;background:#fff;font-weight:700}
+.dbody{flex:1;overflow:auto;padding:16px}
+.line{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #e5e5e5}
+.line img{width:64px;height:64px;object-fit:cover;border-radius:10px;border:2px solid var(--ink);background:var(--pink2)}
+.line small{display:block;color:var(--mut)}
+.qty{display:inline-flex;align-items:center;border:2px solid var(--ink);border-radius:999px;margin-top:6px}
+.qty button{width:32px;height:30px;border:0;background:none;font-weight:700}
+.qty span{min-width:20px;text-align:center;font-weight:700}
+.rm{border:0;background:none;color:var(--mut);text-decoration:underline;font-size:13px;padding:4px 0}
+.empty{text-align:center;padding:40px 10px}
+.empty img{width:120px;margin:0 auto 12px;border-radius:50%;border:2px solid var(--ink)}
+.dfoot{border-top:2px solid var(--ink);padding:16px;display:grid;gap:10px;background:var(--soft)}
+.row{display:flex;justify-content:space-between;gap:12px}
+.row.t{font-size:20px;font-weight:700}
+.cep{display:flex;gap:8px}.cep input{flex:1;width:auto}
+.cep button{border:2px solid var(--ink);border-radius:12px;background:#fff;padding:0 14px;font-weight:700}
+.fr{display:grid;gap:6px}
+.fr label{display:flex;align-items:center;gap:10px;border:2px solid var(--ink);border-radius:12px;padding:10px 12px;background:#fff;cursor:pointer}
+.fr label:has(input:checked){background:var(--lime2)}
+.fr input{width:auto;min-height:0}
+.fr span{flex:1}
+.modal{position:fixed;z-index:42;left:50%;top:50%;transform:translate(-50%,-50%);width:min(920px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto}
+.pd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pd .im{background:var(--pink2);border-right:2px solid var(--ink)}
+.pd .im img{width:100%;aspect-ratio:1;object-fit:cover;mix-blend-mode:multiply}
+.pd .tx{padding:22px;display:flex;flex-direction:column;gap:12px}
+.pd h2{font-size:clamp(30px,3.6vw,42px)}
+.pd .price{font-size:30px;font-weight:700}
+.note{font-size:14px;color:var(--mut);border-left:4px solid var(--lime);padding-left:10px}
+.ck{padding:22px;display:grid;gap:14px}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fg label{display:grid;gap:4px;font-weight:500;font-size:14px}
+.tabs{display:flex;gap:8px}
+.tabs button{flex:1;min-height:48px;border:2px solid var(--ink);border-radius:12px;background:#fff;font-weight:700}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--lime)}
+.qr{display:grid;grid-template-columns:repeat(21,1fr);width:168px;aspect-ratio:1;border:6px solid #fff;outline:2px solid var(--ink)}
+.qr i{background:#fff}.qr i.o{background:var(--ink)}
+.pix{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.okk{text-align:center;padding:30px 22px;display:grid;gap:12px;justify-items:center}
+.okk img{width:140px;border-radius:50%;border:2px solid var(--ink)}
+.toast{position:fixed;left:50%;top:calc(84px + env(safe-area-inset-top,0px));transform:translateX(-50%);z-index:50;background:var(--ink);color:var(--lime);padding:12px 20px;border-radius:999px;font-weight:700;border:2px solid var(--lime)}
+.sample{font-size:13px;color:var(--mut);text-align:center;margin:14px 0 0}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}.cats .cat:nth-child(n+4){display:none}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.ft{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){nav{display:none}.hd .ic{margin-left:auto}.hero,.nost,.faq,.duo,.pd{grid-template-columns:minmax(0,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pd .im{border-right:0;border-bottom:2px solid var(--ink)}.fg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}.cats .cat:nth-child(n+4){display:block}.cats .cat:nth-child(5){display:none}.trust{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.trust div{flex-direction:column;align-items:start;gap:6px;padding:12px}.trust small{display:none}.steps{grid-template-columns:minmax(0,1fr)}.card h3{font-size:15px}.pr b{font-size:17px}.card .bd{padding:10px}.ft{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<div class="top">frete pra todo o brasil · 10% off na primeira compra com o cupom PATINHO</div>
+<header><div class="hd">
+ <a class="logo" href="#inicio"><img src="img/logo.webp" alt="logo ctrl pê: pato verde segurando a tecla"><b>ctrl pê</b></a>
+ <nav aria-label="principal"><a href="#loja">loja</a><a href="#categorias">categorias</a><a href="#presentes">presentes</a><a href="#como">como funciona</a><a href="#duvidas">dúvidas</a></nav>
+ <button class="ic" id="cartBtn" aria-label="abrir carrinho"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round"><path d="M3 4h2.5l2 11h11l2-8H6.5"/><circle cx="9" cy="19.5" r="1.6"/><circle cx="17" cy="19.5" r="1.6"/></svg><span id="cartN"></span></button>
+</div></header>
+
+<main>
+<section class="band" id="inicio"><div class="w">
+ <div class="hero">
+  <div>
+   <h1 class="h">decoração y2k <em>impressa em 3D</em></h1>
+   <p>Objetos com cara de anos 2000 pro seu quarto, sua mesa e sua bolsa. Escolhe a cor, paga no site e recebe em casa, em qualquer lugar do Brasil.</p>
+   <div class="cta"><a class="btn k" href="#loja">ver a loja</a><a class="btn w2" href="#presentes">ideias de presente</a></div>
+  </div>
+  <div class="win" aria-label="vitrine ilustrada">
+   <div class="bar"><span class="px">ctrl_pe.jpg</span><span class="dots"><i></i><i></i><i></i></span></div>
+   <div class="sky" id="sky">
+    <svg class="bg" viewBox="0 0 500 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+     <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd04a"/><stop offset="1" stop-color="#2f8a22"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9be05a"/><stop offset="1" stop-color="#3f9d2a"/></linearGradient><radialGradient id="cl"><stop offset=".6" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+     <g opacity=".9"><ellipse cx="90" cy="70" rx="70" ry="22" fill="url(#cl)"/><ellipse cx="140" cy="60" rx="50" ry="20" fill="url(#cl)"/><ellipse cx="390" cy="110" rx="80" ry="22" fill="url(#cl)"/><ellipse cx="430" cy="98" rx="44" ry="18" fill="url(#cl)"/><ellipse cx="270" cy="40" rx="40" ry="12" fill="url(#cl)"/></g>
+     <path d="M0 300 C120 240 230 250 330 280 S470 300 500 290 V400 H0Z" fill="url(#g1)"/>
+     <path d="M0 330 C150 280 300 300 500 340 V400 H0Z" fill="url(#g2)"/>
+     <path d="M0 330 C150 280 300 300 500 340" fill="none" stroke="#c8f590" stroke-width="3" opacity=".6"/>
+    </svg>
+    <img class="duck" src="img/logo.webp" alt="">
+    <div class="pol" style="left:5%;top:44%;transform:rotate(-7deg)"><img src="img/flip-phone-card-holder.webp" alt="porta-cartão celular flip"><small>flip phone</small></div>
+    <div class="pol" style="right:5%;top:12%;transform:rotate(6deg)"><img src="img/keycaps-pastel.webp" alt="keycaps pastel"><small>keycaps</small></div>
+    <div class="pol" style="right:12%;top:56%;transform:rotate(-3deg)"><img src="img/bubble-lipstick-holder.webp" alt="porta-batom de bolhas"><small>bolhas</small></div>
+    <svg class="stk" style="left:6%;top:8%;width:13%" viewBox="0 0 100 100"><path d="M50 4l12 30 32 2-25 20 9 32-28-18-28 18 9-32L6 36l32-2z" fill="#ff2db4" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg>
+    <svg class="stk" style="left:38%;top:74%;width:11%" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#b4f50f" stroke="#111" stroke-width="5"/><circle cx="36" cy="42" r="6"/><circle cx="64" cy="42" r="6"/><path d="M30 60q20 18 40 0" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/></svg>
+    <svg class="stk" style="left:66%;top:44%;width:7%" viewBox="0 0 40 56"><path d="M4 4v40l10-10 8 18 7-3-8-17h14z" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/></svg>
+   </div>
+  </div>
+ </div>
+ <div class="trust">
+  <div><svg viewBox="0 0 40 40"><rect x="3" y="12" width="22" height="16" rx="3" fill="#b4f50f" stroke="#111" stroke-width="2.5"/><path d="M25 17h7l5 6v5H25z" fill="#ff2db4" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/><circle cx="11" cy="30" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/><circle cx="31" cy="30" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/></svg><span><b>entrega pro brasil todo</b><small>com código de rastreio</small></span></div>
+  <div><svg viewBox="0 0 40 40"><rect x="4" y="9" width="32" height="22" rx="4" fill="#ff2db4" stroke="#111" stroke-width="2.5"/><path d="M4 16h32" stroke="#111" stroke-width="4"/><rect x="9" y="22" width="10" height="4" fill="#fff"/></svg><span><b>pix ou cartão</b><small>pelo Mercado Pago</small></span></div>
+  <div><svg viewBox="0 0 40 40"><circle cx="14" cy="15" r="9" fill="#ff2db4" stroke="#111" stroke-width="2.5"/><circle cx="26" cy="15" r="9" fill="#b4f50f" stroke="#111" stroke-width="2.5"/><circle cx="20" cy="26" r="9" fill="#8ec5ea" stroke="#111" stroke-width="2.5"/></svg><span><b>você escolhe a cor</b><small>várias combinações</small></span></div>
+  <div><svg viewBox="0 0 40 40"><rect x="7" y="6" width="26" height="28" rx="3" fill="#fff" stroke="#111" stroke-width="2.5"/><path d="M12 28h16M12 23h16M12 18h16" stroke="#ff2db4" stroke-width="3"/><path d="M14 6v6h12V6" fill="#b4f50f" stroke="#111" stroke-width="2.5"/></svg><span><b>feito sob demanda</b><small>produção em até 5 dias úteis</small></span></div>
+ </div>
+</div></section>
+
+<section class="band" id="categorias" style="padding-top:0"><div class="w">
+ <h2 class="h h2">escolhe por onde começar</h2>
+ <div class="cats" id="cats"></div>
+</div></section>
+
+<section class="band" id="loja" style="background:var(--soft);border-block:2px solid var(--ink)"><div class="w">
+ <div class="sh"><h2 class="h h2">os queridinhos</h2><p style="margin:0;color:var(--mut)" id="cnt"></p></div>
+ <div class="chips" id="chips" role="group" aria-label="filtrar por categoria"></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band pinkb"><div class="w nost">
+ <div>
+  <h2 class="h h2">saudade de um tempo que você nem viveu direito</h2>
+  <p>Fita cassete, celular de flip, TV de antena. A gente pegou a estética dos anos 2000 e imprimiu em 3D, camada por camada, em cores pastel. Fica lindo no quarto, na mesa e no seu feed.</p>
+  <a class="btn" href="#loja" data-cat="quarto">ver decoração de quarto</a>
+ </div>
+ <div class="tiles"><img src="img/mini-retro-tv.webp" alt="mini tv retrô"><img src="img/brinco-fita-cassete.webp" alt="brinco fita cassete"><img src="img/chaveiro-instax.webp" alt="chaveiro câmera instantânea"><img src="img/funky-retro-pop-shelf.webp" alt="prateleira retrô"><img src="img/espelho-tomada.webp" alt="espelho de tomada ondulado"><img src="img/lollipop-swirl-coaster.webp" alt="porta-copos pirulito"></div>
+</div></section>
+
+<section class="band" id="presentes"><div class="w duo">
+ <div class="box l"><h3 class="h">feito pra quem mora em quarto de 9 m²</h3><p>Quarto pequeno, república, kitnet. Nossos objetos são pequenos, leves e úteis, e cabem no orçamento de quem ainda vive de vale-refeição.</p><button class="btn k" data-max="30">ver até R$ 30</button></div>
+ <div class="box k"><h3 class="h">presente que ninguém mais vai dar igual</h3><p>Chaveiro, keycap ou porta-batom na cor favorita de quem vai ganhar. Original, barato e com cara de que você pensou nisso há semanas.</p><button class="btn" data-cat="chaveiros">ideias de presente</button></div>
+</div></section>
+
+<section class="band" id="como" style="padding-top:0"><div class="w">
+ <h2 class="h h2">como sua peça chega até você</h2>
+ <div class="steps">
+  <div class="win step"><div class="bar"><span class="px">passo 1</span><span class="dots"><i></i><i></i><i></i></span></div><div class="in"><svg viewBox="0 0 54 54"><circle cx="24" cy="24" r="15" fill="#b4f50f" stroke="#111" stroke-width="3"/><path d="M35 35l12 12" stroke="#111" stroke-width="5" stroke-linecap="round"/></svg><b>escolhe</b>o objeto e a cor que combina com você.</div></div>
+  <div class="win step"><div class="bar p"><span class="px">passo 2</span><span class="dots"><i></i><i></i><i></i></span></div><div class="in"><svg viewBox="0 0 54 54"><rect x="6" y="12" width="42" height="30" rx="5" fill="#ff2db4" stroke="#111" stroke-width="3"/><path d="M6 21h42" stroke="#111" stroke-width="5"/></svg><b>paga</b>com Pix ou cartão, sem precisar chamar ninguém no direct.</div></div>
+  <div class="win step"><div class="bar"><span class="px">passo 3</span><span class="dots"><i></i><i></i><i></i></span></div><div class="in"><svg viewBox="0 0 54 54"><rect x="8" y="6" width="38" height="34" rx="3" fill="#fff" stroke="#111" stroke-width="3"/><path d="M14 40v8h26v-8" fill="#b4f50f" stroke="#111" stroke-width="3"/><path d="M20 30h14l-7-12z" fill="#ff2db4" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/><path d="M27 10v8" stroke="#111" stroke-width="3"/></svg><b>a gente imprime</b>seu pedido entra direto na fila da nossa impressora.</div></div>
+  <div class="win step"><div class="bar p"><span class="px">passo 4</span><span class="dots"><i></i><i></i><i></i></span></div><div class="in"><svg viewBox="0 0 54 54"><path d="M8 18l19-10 19 10v22L27 50 8 40z" fill="#e8c48f" stroke="#111" stroke-width="3" stroke-linejoin="round"/><path d="M8 18l19 10 19-10M27 28v22" fill="none" stroke="#111" stroke-width="3"/></svg><b>chega em casa</b>com código de rastreio no seu e-mail.</div></div>
+ </div>
+</div></section>
+
+<section class="band" id="duvidas" style="background:var(--soft);border-top:2px solid var(--ink)"><div class="w faq">
+ <div><h2 class="h h2">dúvidas</h2><p style="color:var(--mut)">Não achou? Manda um oi no Instagram @ctrlpe.</p></div>
+ <div id="faq"></div>
+</div></section>
+
+<section class="band news"><div class="w">
+ <h2 class="h" style="font-size:clamp(30px,4vw,44px)">10% off na primeira compra</h2>
+ <form id="news"><input id="newsEmail" type="email" required placeholder="seu e-mail" aria-label="seu e-mail"><button class="btn k">quero o cupom</button></form>
+</div></section>
+</main>
+
+<footer class="band"><div class="w">
+ <div class="ft">
+  <div><a class="logo" href="#inicio"><img src="img/logo.webp" alt=""><b>ctrl pê</b></a><p>Objetos y2k impressos em 3D, feitos sob demanda e enviados pra todo o Brasil.</p><div class="pay"><span>Pix</span><span>Visa</span><span>Mastercard</span><span>Elo</span><span>Mercado Pago</span></div></div>
+  <div><h4>loja</h4><a href="#loja" data-cat="quarto">quarto</a><a href="#loja" data-cat="mesa">mesa e setup</a><a href="#loja" data-cat="beleza">beleza</a><a href="#loja" data-cat="chaveiros">chaveiros e acessórios</a><a href="#loja" data-cat="games">games</a></div>
+  <div><h4>ajuda</h4><a href="#como">como funciona</a><a href="#duvidas">dúvidas</a><a href="#duvidas">trocas e devoluções</a><a href="#duvidas">prazos e frete</a></div>
+  <div><h4>fala com a gente</h4><a href="#inicio">Instagram @ctrlpe</a><a href="#inicio">TikTok @ctrlpe</a><a href="#inicio">oi@ctrlpe.com.br</a></div>
+ </div>
+ <div class="legal"><span>ctrl pê · CNPJ 00.000.000/0001-00</span><span>protótipo: preços, prazos, frete e contatos são de exemplo. Produtos, fotos e cores vêm da Central.</span></div>
+</div></footer>
+
+<div id="layer"></div>
+<div id="toast" class="toast" hidden></div>
+
+<script>
+{
+const P=[
+["espelho-tomada","Espelho de tomada ondulado","quarto",34.9,"Espelho de tomada com borda ondulada e listras pastel. Confira se a sua tomada é do padrão 4×2 antes de comprar.",[["Pastel","#ffd1e3"],["Rosa","#f4a7c3"],["Azul","#8ec5ea"]],1,60],
+["funky-retro-pop-shelf","Prateleira retrô de bolinhas","quarto",89.9,"Prateleira de parede com moldura arredondada, fundo de bolinhas e prateleiras xadrez.",[["Roxo e verde","#7b4fc9"],["Rosa e branco","#f4a7c3"]],0,380],
+["mini-retro-tv","Mini TV retrô","quarto",59.9,"Mini televisão com antena, de enfeite. Fica linda na estante.",[["Laranja","#f59a3c"],["Rosa","#f4a7c3"]],1,120],
+["happy-pill","Quadro cápsula happy","quarto",49.9,"Cápsula gigante “happy 100mg” para pendurar na parede.",[["Amarelo e branco","#f7d84a"],["Rosa e branco","#f4a7c3"]],0,150],
+["porta-canecas","Porta-canecas flor","quarto",69.9,"Árvore com base de flor e 6 galhos para pendurar suas canecas.",[["Rosa","#f4a7c3"],["Roxo","#7b4fc9"],["Verde","#8fcf5a"]],1,320],
+["lollipop-swirl-coaster","Porta-copos pirulito","quarto",22.9,"Porta-copos em espiral de pirulito, em duas cores.",[["Rosa e branco","#f4a7c3"],["Roxo e branco","#7b4fc9"],["Azul e branco","#8ec5ea"]],1,40],
+["wibble-laptop-stand","Suporte de notebook ondulado","mesa",54.9,"Suporte vertical ondulado. Escolha o vão pela espessura do notebook fechado (de 13 a 25 mm).",[["Branco","#f4f1ea"],["Azul","#8ec5ea"],["Rosa","#f4a7c3"],["Azul escuro","#2f4f8f"]],1,180],
+["suporte-fone","Suporte de headphone ondulado","mesa",64.9,"Suporte de headphone com base em ondas. Deixa a mesa organizada e bonita.",[["Roxo e rosa","#7b4fc9"],["Verde e rosa","#8fcf5a"]],0,220],
+["suporte-celular","Suporte de celular ondulado","mesa",24.9,"Suporte de celular em forma de onda, pra assistir aula e série.",[["Branco","#f4f1ea"],["Azul","#8ec5ea"],["Rosa","#f4a7c3"],["Rosa claro","#ffd1e3"]],1,60],
+["wibble-tray","Bandejinha ondulada","mesa",29.9,"Bandejinha ondulada para chaves, anéis e miudezas.",[["Branco","#f4f1ea"],["Azul claro","#bfe1ff"],["Rosa","#f4a7c3"]],1,70],
+["bubble-coaster","Porta-copos bolhas","mesa",22.9,"Porta-copos com borda de bolinhas. Também serve de bandejinha.",[["Rosa claro","#ffd1e3"],["Azul","#8ec5ea"],["Branco","#f4f1ea"]],0,45],
+["bubble-lipstick-holder","Porta-batom de bolhas","beleza",39.9,"Porta-batom de bolhas com alça. Tamanhos P, M e G.",[["Rosa","#f4a7c3"],["Azul claro","#bfe1ff"],["Branco","#f4f1ea"],["Rosa claro","#ffd1e3"]],1,90],
+["kit-lacos","Potinhos linha laços","beleza",29.9,"Potinhos com laços em relevo para algodão, cotonete, batom e escova de dente.",[["Rosa claro","#ffd1e3"],["Branco","#f4f1ea"],["Azul claro","#bfe1ff"]],0,80],
+["potes-ada-k","Pote florzinha com alça","beleza",34.9,"Pote em formato de flor, com tampa e alça.",[["Azul e rosa","#8ec5ea"],["Verde e rosa","#8fcf5a"],["Laranja e rosa","#f59a3c"]],1,90],
+["chaveiro-instax","Chaveiro câmera instantânea","chaveiros",19.9,"Chaveiro em formato de câmera instantânea.",[["Rosa","#f4a7c3"],["Azul","#8ec5ea"],["Branco","#f4f1ea"],["Rosa claro","#ffd1e3"]],1,15],
+["chaveiro-margarida","Chaveiro margarida abridor","chaveiros",17.9,"Chaveiro de margarida que também abre lata.",[["Branco e rosa","#f4f1ea"],["Rosa","#f4a7c3"],["Amarelo","#f7d84a"],["Roxo","#7b4fc9"]],1,12],
+["brinco-fita-cassete","Brinco fita cassete","chaveiros",24.9,"Par de brincos de fita cassete, leves de verdade.",[["Rosa e branco","#f4a7c3"],["Azul e branco","#8ec5ea"],["Rosa escuro","#e0559a"]],0,8],
+["peixe-abridor","Chaveiro peixinho abridor","chaveiros",17.9,"Chaveiro de peixinho que abre lata sem estragar a unha.",[["Rosa e amarelo","#e0559a"],["Roxo e amarelo","#7b4fc9"],["Verde e amarelo","#8fcf5a"]],1,12],
+["flip-phone-card-holder","Porta-cartão celular flip","chaveiros",39.9,"Porta-cartão em formato de celular flip, com ímã. Cabe photocard e polaroid.",[["Branco e azul","#8ec5ea"],["Branco e rosa","#f4a7c3"]],1,50],
+["keycaps-pastel","Kit 16 keycaps pastel","games",79.9,"16 keycaps fofas para teclado mecânico, encaixe MX: coração, flor, morango, laço, estrela e mais.",[["Pastel","#ffd1e3"]],0,60]];
+const CAT=[["quarto","quarto","prateleiras e espelhos de tomada","funky-retro-pop-shelf"],["mesa","mesa e setup","suportes que liberam a mesa","wibble-laptop-stand"],["beleza","beleza","bancada organizada e fofa","bubble-lipstick-holder"],["chaveiros","chaveiros e acessórios","úteis e fofos ao mesmo tempo","chaveiro-instax"],["games","games","keycaps com personalidade","keycaps-pastel"]];
+const FAQ=[["Quanto tempo demora?","Pronta entrega sai em até 2 dias úteis. Sob encomenda, a produção leva até 5 dias úteis. Depois soma o prazo do frete, que aparece antes de você pagar."],["Vocês entregam no Brasil todo?","Sim, pelos Correios ou transportadora, com código de rastreio. O frete é calculado pelo CEP no carrinho."],["Como eu pago?","Pix ou cartão em até 3x sem juros, pelo Mercado Pago, dentro do site."],["Do que é feito?","PLA, um plástico de origem vegetal (amido de milho ou cana). É leve e firme, mas não gosta de calor forte: nada de carro no sol nem lava-louças."],["A peça vem lisa?","Impressão 3D tem linhas finas de camada. Faz parte do charme. As cores podem variar um pouco da foto."],["E se chegar quebrado?","Manda uma foto em até 7 dias e a gente reimprime ou devolve o dinheiro."],["Posso trocar ou devolver?","Sim, em até 7 dias depois de receber, pelo direito de arrependimento do Código de Defesa do Consumidor."]];
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}),G=id=>P.find(p=>p[0]===id);
+let cat="",max=0,sel={},cart=[],frete=null,cepOk="";
+try{cart=JSON.parse(localStorage.getItem("cp_cart")||"[]").filter(i=>G(i.id))}catch(e){}
+const saveC=()=>{try{localStorage.setItem("cp_cart",JSON.stringify(cart))}catch(e){}$("#cartN").textContent=cart.reduce((a,i)=>a+i.q,0)||""};
+const toast=t=>{const e=$("#toast");e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,2200)};
+$("#cats").innerHTML=CAT.map(c=>`<button class="cat" data-cat="${c[0]}"><svg class="fold" viewBox="0 0 40 32"><path d="M2 6a3 3 0 013-3h10l4 4h16a3 3 0 013 3v17a3 3 0 01-3 3H5a3 3 0 01-3-3z" fill="#ffe14a" stroke="#111" stroke-width="2.5"/></svg><img src="img/${c[3]}.webp" alt="" loading="lazy"><div><b>${esc(c[1])}</b><small>${esc(c[2])}</small></div></button>`).join("");
+$("#faq").innerHTML=FAQ.map((f,i)=>`<details${i?"":" open"}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
+function chips(){$("#chips").innerHTML=[["","tudo"],...CAT.map(c=>[c[0],c[1]])].map(c=>`<button class="chip" data-chip="${c[0]}" aria-pressed="${!max&&cat===c[0]}">${esc(c[1])}</button>`).join("")+(max?`<button class="chip" data-chip="" aria-pressed="true">até ${brl(max)} ✕</button>`:"")}
+function grid(){const L=P.filter(p=>(!cat||p[2]===cat)&&(!max||p[3]<=max));$("#cnt").textContent=L.length+(L.length===1?" produto":" produtos");
+ $("#grid").innerHTML=L.map(p=>{const s=sel[p[0]]||0;return`<article class="card"><button class="ph" data-open="${p[0]}" aria-label="ver ${esc(p[1])}"><img src="img/${p[0]}.webp" alt="${esc(p[1])} ${esc(p[5][s][0])} impresso em 3D" loading="lazy"><span class="tag${p[6]?" ok":""}">${p[6]?"pronta entrega":"sob encomenda"}</span></button><div class="bd"><h3>${esc(p[1])}</h3><div class="sw" role="group" aria-label="cores">${p[5].map((c,i)=>`<button style="background:${c[1]}" aria-label="${esc(c[0])}" title="${esc(c[0])}" aria-pressed="${i===s}" data-sw="${p[0]}" data-i="${i}"></button>`).join("")}</div><div class="pr"><b>${brl(p[3])}</b><small>${brl(p[3]*.95)} no Pix</small></div><button class="add" data-add="${p[0]}">colocar no carrinho</button></div></article>`}).join("")}
+function render(){chips();grid()}
+function add(id,q=1){const s=sel[id]||0,k=id+":"+s,f=cart.find(i=>i.k===k);f?f.q+=q:cart.push({k,id,s,q});saveC();frete=null;toast("foi pro carrinho! 🦆");if(!$(".drawer"))return;openCart()}
+function close(){$("#layer").innerHTML="";document.body.style.overflow=""}
+function shell(inner,cls){$("#layer").innerHTML=`<div class="veil" data-close></div>${inner}`;document.body.style.overflow="hidden";const f=$("#layer ."+cls+" button, #layer ."+cls+" input");f&&f.focus()}
+function sub(){return cart.reduce((a,i)=>a+G(i.id)[3]*i.q,0)}
+function peso(){return cart.reduce((a,i)=>a+G(i.id)[7]*i.q,0)+150}
+function fretes(cep){const r=+cep[0],kg=Math.ceil(peso()/300),far=1+Math.abs(r-8)*.09;return[["PAC",Math.round((18.9+kg*2.4)*far*10)/10,Math.abs(r-8)>3?"8 a 11 dias úteis":"5 a 8 dias úteis"],["SEDEX",Math.round((29.9+kg*3.9)*far*10)/10,Math.abs(r-8)>3?"3 a 5 dias úteis":"1 a 3 dias úteis"]]}
+function openCart(){const s=sub(),fs=cepOk?fretes(cepOk):[];const fv=frete!=null&&fs[frete]?fs[frete][1]:0;
+ shell(`<aside class="drawer" role="dialog" aria-label="carrinho"><div class="bar p"><span class="px">carrinho</span><button class="x" data-close aria-label="fechar">✕</button></div><div class="dbody">${cart.length?cart.map(i=>{const p=G(i.id);return`<div class="line"><img src="img/${p[0]}.webp" alt=""><div><b>${esc(p[1])}</b><small>cor: ${esc(p[5][i.s][0])} · ${p[6]?"pronta entrega":"sob encomenda"}</small><span class="qty"><button data-q="${i.k}" data-d="-1" aria-label="menos">−</button><span>${i.q}</span><button data-q="${i.k}" data-d="1" aria-label="mais">+</button></span> <button class="rm" data-rm="${i.k}">remover</button></div><b>${brl(p[3]*i.q)}</b></div>`}).join(""):`<div class="empty"><img src="img/logo.webp" alt=""><p><b>seu carrinho tá mais vazio que a geladeira da república.</b></p><button class="btn" data-close data-go="loja">ver a loja</button></div>`}</div>${cart.length?`<div class="dfoot"><label for="cep" style="font-weight:700">calcule o frete</label><form class="cep" id="cepF"><input id="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" value="${esc(cepOk)}" aria-label="CEP"><button>calcular</button></form>${fs.length?`<div class="fr">${fs.map((f,j)=>`<label><input type="radio" name="fr" value="${j}"${frete===j?" checked":""}><span><b>${f[0]}</b> · ${f[2]}</span><b>${brl(f[1])}</b></label>`).join("")}</div>`:""}<div class="row"><span>subtotal</span><b>${brl(s)}</b></div><div class="row"><span>frete</span><b>${frete!=null?brl(fv):"—"}</b></div><div class="row t"><span>total</span><span>${brl(s+fv)}</span></div><small style="color:var(--mut)">ou ${brl((s+fv)*.95)} no Pix · até 3x sem juros no cartão</small><button class="btn k" id="goCk"${frete==null?" disabled style=\"opacity:.5\"":""}>${frete==null?"calcule o frete pra continuar":"finalizar compra"}</button></div>`:""}</aside>`,"drawer")}
+function openProd(id){const p=G(id),s=sel[id]||0;
+ shell(`<div class="modal win" role="dialog" aria-label="${esc(p[1])}"><div class="bar"><span class="px">${esc(p[0])}.3d</span><button class="x" data-close aria-label="fechar">✕</button></div><div class="pd"><div class="im"><img src="img/${p[0]}.webp" alt="${esc(p[1])} impresso em 3D"></div><div class="tx"><span class="tag${p[6]?" ok":""}" style="position:static;align-self:start">${p[6]?"pronta entrega":"sob encomenda · produção em até 5 dias úteis"}</span><h2 class="h">${esc(p[1])}</h2><div class="price">${brl(p[3])}</div><small style="color:var(--mut);margin-top:-8px">${brl(p[3]*.95)} no Pix · ou 3x de ${brl(p[3]/3)} sem juros</small><p style="margin:0">${esc(p[4])}</p><div><b style="font-size:14px">cor: <span id="cn">${esc(p[5][s][0])}</span></b><div class="sw" style="margin-top:6px">${p[5].map((c,i)=>`<button style="background:${c[1]};width:32px;height:32px" aria-label="${esc(c[0])}" aria-pressed="${i===s}" data-sw="${p[0]}" data-i="${i}" data-m="1"></button>`).join("")}</div></div><button class="btn k" data-add="${p[0]}" data-close>colocar no carrinho</button><p class="note">Impressão 3D tem linhas finas de camada: é o charme, não defeito. As cores podem variar um pouco da foto.</p></div></div></div>`,"modal")}
+function qr(){let s=7,h="";for(let y=0;y<21;y++)for(let x=0;x<21;x++){const f=(x<7&&y<7)||(x>13&&y<7)||(x<7&&y>13),edge=f&&(x%14===0||x%14===6||y%14===0||y%14===6||((x%14>1&&x%14<5)&&(y%14>1&&y%14<5)));s=s*16807%2147483647;h+=`<i class="${f?(edge?"o":""):(s%3===0?"o":"")}"></i>`}return h}
+function openCk(step,pay){const s=sub(),f=fretes(cepOk)[frete],t=s+f[1];pay=pay||"pix";
+ const head=`<div class="bar"><span class="px">checkout · passo ${step} de 2</span><button class="x" data-close aria-label="fechar">✕</button></div>`;
+ if(step===1)return shell(`<div class="modal win" role="dialog" aria-label="checkout">${head}<form class="ck" id="ck1"><h2 class="h" style="font-size:34px">falta pouco. só precisamos saber pra onde mandar.</h2><div class="fg"><label>nome completo<input id="ckNome" required autocomplete="name"></label><label>e-mail<input id="ckEmail" type="email" required autocomplete="email"></label><label>celular (WhatsApp)<input id="ckTel" inputmode="tel" required autocomplete="tel"></label><label>CEP<input id="ckCep" value="${esc(cepOk)}" readonly></label><label>endereço e número<input id="ckEnd" required autocomplete="street-address"></label><label>complemento<input id="ckComp"></label></div><div class="row t"><span>${cart.reduce((a,i)=>a+i.q,0)} itens + ${f[0]}</span><span>${brl(t)}</span></div><button class="btn k">ir para o pagamento</button></form></div>`,"modal");
+ shell(`<div class="modal win" role="dialog" aria-label="pagamento">${head}<div class="ck"><h2 class="h" style="font-size:34px">pagamento</h2><div class="tabs" role="group" aria-label="forma de pagamento"><button data-pay="pix" aria-pressed="${pay==="pix"}">Pix · ${brl(t*.95)}</button><button data-pay="cartao" aria-pressed="${pay==="cartao"}">cartão · ${brl(t)}</button></div>${pay==="pix"?`<div class="pix"><div class="qr">${qr()}</div><div style="flex:1;min-width:200px"><p style="margin-top:0"><b>copia o código e paga no app do banco.</b> A gente confirma sozinho.</p><input readonly value="00020126580014br.gov.bcb.pix0136exemplo-ctrlpe" aria-label="código Pix de exemplo"><p class="note">Na loja de verdade, o QR code vem do Mercado Pago e expira em 30 minutos.</p></div></div>`:`<div class="fg"><label>número do cartão<input inputmode="numeric" placeholder="0000 0000 0000 0000" autocomplete="cc-number"></label><label>nome no cartão<input autocomplete="cc-name"></label><label>validade<input placeholder="MM/AA" autocomplete="cc-exp"></label><label>CVV<input inputmode="numeric" placeholder="123" autocomplete="cc-csc"></label><label>parcelas<select><option>1x de ${brl(t)}</option><option>2x de ${brl(t/2)} sem juros</option><option>3x de ${brl(t/3)} sem juros</option></select></label></div><p class="note">Na loja de verdade, esses campos são do Mercado Pago: o número do cartão nunca passa pelo nosso servidor.</p>`}<button class="btn k" id="payOk">${pay==="pix"?"simular Pix pago":"pagar "+brl(t)}</button></div></div>`,"modal")}
+function done(){const n="PED-"+String(1000+Math.floor(Math.random()*900)).padStart(4,"0");cart=[];frete=null;saveC();
+ shell(`<div class="modal win" role="dialog" aria-label="pedido confirmado"><div class="bar"><span class="px">pedido confirmado</span><button class="x" data-close aria-label="fechar">✕</button></div><div class="okk"><img src="img/logo.webp" alt=""><h2 class="h" style="font-size:40px;color:var(--pink)">pago!</h2><p style="font-size:18px;margin:0">o pedido <b>${n}</b> já entrou na fila da impressora.</p><p class="note" style="text-align:left;max-width:440px">Na loja de verdade, nesse momento o pedido aparece sozinho na Central, em Pedidos, como “Site · Pago”, com cliente, itens e frete.</p><button class="btn" data-close>continuar comprando</button></div></div>`,"modal")}
+document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(!t)return;const d=t.dataset;
+ if(d.cat!==undefined&&d.cat){cat=d.cat;max=0;render();if(t.tagName==="BUTTON"){e.preventDefault();$("#loja").scrollIntoView({behavior:"smooth"})}return}
+ if(d.max){max=+d.max;cat="";render();$("#loja").scrollIntoView({behavior:"smooth"});return}
+ if(d.chip!==undefined){cat=d.chip;max=0;render();return}
+ if(d.sw){sel[d.sw]=+d.i;if(d.m){openProd(d.sw)}grid();return}
+ if(d.add){add(d.add);if(d.close!==undefined)close();return}
+ if(d.open){openProd(d.open);return}
+ if(d.q){const i=cart.find(x=>x.k===d.q);i.q+=+d.d;if(i.q<1)cart=cart.filter(x=>x!==i);saveC();frete=null;openCart();return}
+ if(d.rm){cart=cart.filter(x=>x.k!==d.rm);saveC();frete=null;openCart();return}
+ if(d.pay){openCk(2,d.pay);return}
+ if(t.id==="payOk"){done();return}
+ if(t.id==="goCk"){if(frete!=null)openCk(1);return}
+ if(t.id==="cartBtn"){openCart();return}
+ if(d.close!==undefined){close();if(d.go)$("#"+d.go).scrollIntoView({behavior:"smooth"});return}
+});
+document.addEventListener("click",e=>{if(e.target.matches(".veil"))close()});
+document.addEventListener("change",e=>{if(e.target.name==="fr"){frete=+e.target.value;openCart()}});
+document.addEventListener("submit",e=>{e.preventDefault();const f=e.target;
+ if(f.id==="cepF"){const v=$("#cep").value.replace(/\D/g,"");if(v.length!==8){toast("CEP precisa ter 8 números");return}cepOk=v.slice(0,5)+"-"+v.slice(5);frete=null;openCart();return}
+ if(f.id==="ck1"){openCk(2);return}
+ if(f.id==="news"){f.innerHTML='<p style="margin:0;font-weight:700">anotado! o cupom PATINHO vale na primeira compra.</p>'}
+});
+document.addEventListener("input",e=>{if(e.target.id==="cep"){let v=e.target.value.replace(/\D/g,"").slice(0,8);e.target.value=v.length>5?v.slice(0,5)+"-"+v.slice(5):v}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+render();saveC();
+}
+</script>
