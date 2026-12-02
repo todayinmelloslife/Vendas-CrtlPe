@@ -13,7 +13,7 @@ Ligada à **Central da Fábrica 3D** (repositório Loja-3d, arquivo `hostinger/l
   - `instalar.php`: instala/ajusta a config testando Central (`loja.php?a=ping`), Mercado Pago e Melhor Envio. Depois de instalado, só ajusta com a chave atual da loja.
   - `assets/loja.css|js`.
 - `prototipo/`: protótipo de design (artifact). `docs/`: copy, integração, `colocar-no-ar.md`.
-- `testes/e2e_loja.py`: 70 checagens (loja + Central real na 8088 + `mock_servicos.php` na 8091 imitando Mercado Pago e Melhor Envio). `testes/router.php` emula o `.htaccess`.
+- `testes/e2e_loja.py`: 65 checagens (loja + Central real na 8088 + `mock_servicos.php` na 8091 imitando Mercado Pago e Melhor Envio). `testes/router.php` emula o `.htaccess`.
 
 ## Como testar
 ```
