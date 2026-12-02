@@ -57,6 +57,7 @@ Na Central, a reserva ("tem pronto? então reserva; se não tem, gera ordem de p
 - Calcula Correios (PAC/SEDEX) e transportadoras pelo **CEP + peso e medidas** do carrinho, que vêm de `peso` e `dimensoes` da Central (mais a caixa, que é uma configuração).
 - O cliente escolhe o frete e o valor vai junto no pedido (`frete`). Depois dá para gerar a etiqueta pelo Melhor Envio.
 - Produto sem peso ou medidas usa um padrão, mas o certo é preencher na Central.
+- **Origem:** Curitiba/PR. A postagem é na agência dos Correios do bairro Seminário, ao lado da Daju. No Melhor Envio, escolher "postar em agência dos Correios" e usar o CEP do endereço de envio de vocês como origem (confirmar o CEP).
 
 ### 6. Segurança (mesmo nível da Central e da Caverna)
 CSP sem inline, todo texto passa por `esc()`, carrinho validado no servidor (**o preço sempre vem da Central, nunca do navegador**), limite de tentativas, chaves do Mercado Pago, Melhor Envio e HMAC guardadas fora da pasta do site, CPF do cliente não fica no site (só no Mercado Pago, que exige).

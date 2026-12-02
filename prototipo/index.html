@@ -11,7 +11,8 @@
    LAYOUT laptop: texto à esquerda, janela do céu à direita; celular: texto, janela, botões */
 :root{color-scheme:light;--bg:#fff;--ink:#111;--mut:#5d5d66;--line:#111;--lime:#b4f50f;--lime2:#e6ffad;--pink:#ff2db4;--pink2:#ffe3f3;--sky:#3c86e6;--soft:#f6f6f2}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+html{overflow-x:hidden;overscroll-behavior-x:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:hidden;overscroll-behavior-x:none;position:relative;width:100%}
 a{color:inherit}
 button{font:inherit;cursor:pointer}
 img{display:block}
@@ -115,9 +116,9 @@ details[open]{background:var(--soft)}
 details p{margin:0;padding:0 16px 16px}
 .news{background:var(--lime);border-block:2px solid var(--ink)}
 .news .w{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.news form{display:flex;gap:10px;flex-wrap:wrap;flex:1;max-width:520px}
+.news form{display:flex;gap:10px;flex-wrap:wrap;flex:1 1 320px;max-width:520px}
 input,select{font:inherit;font-size:16px;min-height:48px;padding:0 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;width:100%}
-.news input{flex:1;min-width:200px;width:auto}
+.news input{flex:1 1 180px;width:auto}
 footer{background:var(--ink);color:#ddd}
 .ft{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px}
 .ft h4{color:var(--lime);margin:0 0 10px;font-size:15px}
@@ -212,7 +213,7 @@ footer{background:var(--ink);color:#ddd}
   </div>
  </div>
  <div class="trust">
-  <div><svg viewBox="0 0 40 40"><rect x="3" y="12" width="22" height="16" rx="3" fill="#b4f50f" stroke="#111" stroke-width="2.5"/><path d="M25 17h7l5 6v5H25z" fill="#ff2db4" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/><circle cx="11" cy="30" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/><circle cx="31" cy="30" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/></svg><span><b>entrega pro brasil todo</b><small>com código de rastreio</small></span></div>
+  <div><svg viewBox="0 0 40 40"><rect x="3" y="12" width="22" height="16" rx="3" fill="#b4f50f" stroke="#111" stroke-width="2.5"/><path d="M25 17h7l5 6v5H25z" fill="#ff2db4" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/><circle cx="11" cy="30" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/><circle cx="31" cy="30" r="4" fill="#fff" stroke="#111" stroke-width="2.5"/></svg><span><b>entrega pro brasil todo</b><small>sai de Curitiba, com rastreio</small></span></div>
   <div><svg viewBox="0 0 40 40"><rect x="4" y="9" width="32" height="22" rx="4" fill="#ff2db4" stroke="#111" stroke-width="2.5"/><path d="M4 16h32" stroke="#111" stroke-width="4"/><rect x="9" y="22" width="10" height="4" fill="#fff"/></svg><span><b>pix ou cartão</b><small>pelo Mercado Pago</small></span></div>
   <div><svg viewBox="0 0 40 40"><circle cx="14" cy="15" r="9" fill="#ff2db4" stroke="#111" stroke-width="2.5"/><circle cx="26" cy="15" r="9" fill="#b4f50f" stroke="#111" stroke-width="2.5"/><circle cx="20" cy="26" r="9" fill="#8ec5ea" stroke="#111" stroke-width="2.5"/></svg><span><b>você escolhe a cor</b><small>várias combinações</small></span></div>
   <div><svg viewBox="0 0 40 40"><rect x="7" y="6" width="26" height="28" rx="3" fill="#fff" stroke="#111" stroke-width="2.5"/><path d="M12 28h16M12 23h16M12 18h16" stroke="#ff2db4" stroke-width="3"/><path d="M14 6v6h12V6" fill="#b4f50f" stroke="#111" stroke-width="2.5"/></svg><span><b>feito sob demanda</b><small>produção em até 5 dias úteis</small></span></div>
@@ -303,7 +304,7 @@ const P=[
 ["flip-phone-card-holder","Porta-cartão celular flip","chaveiros",39.9,"Porta-cartão em formato de celular flip, com ímã. Cabe photocard e polaroid.",[["Branco e azul","#8ec5ea"],["Branco e rosa","#f4a7c3"]],1,50],
 ["keycaps-pastel","Kit 16 keycaps pastel","games",79.9,"16 keycaps fofas para teclado mecânico, encaixe MX: coração, flor, morango, laço, estrela e mais.",[["Pastel","#ffd1e3"]],0,60]];
 const CAT=[["quarto","quarto","prateleiras e espelhos de tomada","funky-retro-pop-shelf"],["mesa","mesa e setup","suportes que liberam a mesa","wibble-laptop-stand"],["beleza","beleza","bancada organizada e fofa","bubble-lipstick-holder"],["chaveiros","chaveiros e acessórios","úteis e fofos ao mesmo tempo","chaveiro-instax"],["games","games","keycaps com personalidade","keycaps-pastel"]];
-const FAQ=[["Quanto tempo demora?","Pronta entrega sai em até 2 dias úteis. Sob encomenda, a produção leva até 5 dias úteis. Depois soma o prazo do frete, que aparece antes de você pagar."],["Vocês entregam no Brasil todo?","Sim, pelos Correios ou transportadora, com código de rastreio. O frete é calculado pelo CEP no carrinho."],["Como eu pago?","Pix ou cartão em até 3x sem juros, pelo Mercado Pago, dentro do site."],["Do que é feito?","PLA, um plástico de origem vegetal (amido de milho ou cana). É leve e firme, mas não gosta de calor forte: nada de carro no sol nem lava-louças."],["A peça vem lisa?","Impressão 3D tem linhas finas de camada. Faz parte do charme. As cores podem variar um pouco da foto."],["E se chegar quebrado?","Manda uma foto em até 7 dias e a gente reimprime ou devolve o dinheiro."],["Posso trocar ou devolver?","Sim, em até 7 dias depois de receber, pelo direito de arrependimento do Código de Defesa do Consumidor."]];
+const FAQ=[["Quanto tempo demora?","Pronta entrega sai em até 2 dias úteis. Sob encomenda, a produção leva até 5 dias úteis. Depois soma o prazo do frete, que aparece antes de você pagar."],["Vocês entregam no Brasil todo?","Sim. Os pedidos saem de Curitiba (PR) pelos Correios, PAC ou SEDEX, com código de rastreio. O frete é calculado pelo CEP no carrinho."],["Como eu pago?","Pix ou cartão em até 3x sem juros, pelo Mercado Pago, dentro do site."],["Do que é feito?","PLA, um plástico de origem vegetal (amido de milho ou cana). É leve e firme, mas não gosta de calor forte: nada de carro no sol nem lava-louças."],["A peça vem lisa?","Impressão 3D tem linhas finas de camada. Faz parte do charme. As cores podem variar um pouco da foto."],["E se chegar quebrado?","Manda uma foto em até 7 dias e a gente reimprime ou devolve o dinheiro."],["Posso trocar ou devolver?","Sim, em até 7 dias depois de receber, pelo direito de arrependimento do Código de Defesa do Consumidor."]];
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}),G=id=>P.find(p=>p[0]===id);
 let shown=8,cat="",max=0,sel={},cart=[],frete=null,cepOk="";
