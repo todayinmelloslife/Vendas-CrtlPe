@@ -84,6 +84,11 @@ nav a:hover{background:var(--pink2)}
 .pr b{font-size:20px;white-space:nowrap}.pr small{color:var(--mut);white-space:nowrap}
 .add{min-height:44px;border:2px solid var(--ink);border-radius:12px;background:var(--lime);font-weight:700}
 .add:hover{background:var(--ink);color:var(--lime)}
+.more{display:flex;justify-content:center;margin-top:28px}
+.mb{display:grid;justify-items:center;gap:8px;border:0;background:none;font-weight:700;color:var(--ink);padding:4px}
+.mb svg{width:58px;height:58px;padding:14px;border:2px solid var(--ink);border-radius:50%;background:var(--lime);box-shadow:3px 3px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.mb:hover svg{transform:translateY(3px);box-shadow:3px 0 0 var(--ink)}
+.mb:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:12px}
 .pinkb{background:var(--pink);color:#fff;border-block:2px solid var(--ink)}
 .nost{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
 .nost .h2{color:#fff}
@@ -223,6 +228,7 @@ footer{background:var(--ink);color:#ddd}
  <div class="sh"><h2 class="h h2">os queridinhos</h2><p style="margin:0;color:var(--mut)" id="cnt"></p></div>
  <div class="chips" id="chips" role="group" aria-label="filtrar por categoria"></div>
  <div class="grid" id="grid"></div>
+ <div class="more" id="more"></div>
 </div></section>
 
 <section class="band pinkb"><div class="w nost">
@@ -300,7 +306,7 @@ const CAT=[["quarto","quarto","prateleiras e espelhos de tomada","funky-retro-po
 const FAQ=[["Quanto tempo demora?","Pronta entrega sai em até 2 dias úteis. Sob encomenda, a produção leva até 5 dias úteis. Depois soma o prazo do frete, que aparece antes de você pagar."],["Vocês entregam no Brasil todo?","Sim, pelos Correios ou transportadora, com código de rastreio. O frete é calculado pelo CEP no carrinho."],["Como eu pago?","Pix ou cartão em até 3x sem juros, pelo Mercado Pago, dentro do site."],["Do que é feito?","PLA, um plástico de origem vegetal (amido de milho ou cana). É leve e firme, mas não gosta de calor forte: nada de carro no sol nem lava-louças."],["A peça vem lisa?","Impressão 3D tem linhas finas de camada. Faz parte do charme. As cores podem variar um pouco da foto."],["E se chegar quebrado?","Manda uma foto em até 7 dias e a gente reimprime ou devolve o dinheiro."],["Posso trocar ou devolver?","Sim, em até 7 dias depois de receber, pelo direito de arrependimento do Código de Defesa do Consumidor."]];
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"}),G=id=>P.find(p=>p[0]===id);
-let cat="",max=0,sel={},cart=[],frete=null,cepOk="";
+let shown=8,cat="",max=0,sel={},cart=[],frete=null,cepOk="";
 try{cart=JSON.parse(localStorage.getItem("cp_cart")||"[]").filter(i=>G(i.id))}catch(e){}
 const saveC=()=>{try{localStorage.setItem("cp_cart",JSON.stringify(cart))}catch(e){}$("#cartN").textContent=cart.reduce((a,i)=>a+i.q,0)||""};
 const toast=t=>{const e=$("#toast");e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,2200)};
@@ -308,8 +314,8 @@ $("#cats").innerHTML=CAT.map(c=>`<button class="cat" data-cat="${c[0]}"><svg cla
 $("#faq").innerHTML=FAQ.map((f,i)=>`<details${i?"":" open"}><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join("");
 function chips(){$("#chips").innerHTML=[["","tudo"],...CAT.map(c=>[c[0],c[1]])].map(c=>`<button class="chip" data-chip="${c[0]}" aria-pressed="${!max&&cat===c[0]}">${esc(c[1])}</button>`).join("")+(max?`<button class="chip" data-chip="" aria-pressed="true">até ${brl(max)} ✕</button>`:"")}
 function grid(){const L=P.filter(p=>(!cat||p[2]===cat)&&(!max||p[3]<=max));$("#cnt").textContent=L.length+(L.length===1?" produto":" produtos");
- $("#grid").innerHTML=L.map(p=>{const s=sel[p[0]]||0;return`<article class="card"><button class="ph" data-open="${p[0]}" aria-label="ver ${esc(p[1])}"><img src="img/${p[0]}.webp" alt="${esc(p[1])} ${esc(p[5][s][0])} impresso em 3D" loading="lazy"><span class="tag${p[6]?" ok":""}">${p[6]?"pronta entrega":"sob encomenda"}</span></button><div class="bd"><h3>${esc(p[1])}</h3><div class="sw" role="group" aria-label="cores">${p[5].map((c,i)=>`<button style="background:${c[1]}" aria-label="${esc(c[0])}" title="${esc(c[0])}" aria-pressed="${i===s}" data-sw="${p[0]}" data-i="${i}"></button>`).join("")}</div><div class="pr"><b>${brl(p[3])}</b><small>${brl(p[3]*.95)} no Pix</small></div><button class="add" data-add="${p[0]}">colocar no carrinho</button></div></article>`}).join("")}
-function render(){chips();grid()}
+ $("#grid").innerHTML=L.slice(0,shown).map(p=>{const s=sel[p[0]]||0;return`<article class="card"><button class="ph" data-open="${p[0]}" aria-label="ver ${esc(p[1])}"><img src="img/${p[0]}.webp" alt="${esc(p[1])} ${esc(p[5][s][0])} impresso em 3D" loading="lazy"><span class="tag${p[6]?" ok":""}">${p[6]?"pronta entrega":"sob encomenda"}</span></button><div class="bd"><h3>${esc(p[1])}</h3><div class="sw" role="group" aria-label="cores">${p[5].map((c,i)=>`<button style="background:${c[1]}" aria-label="${esc(c[0])}" title="${esc(c[0])}" aria-pressed="${i===s}" data-sw="${p[0]}" data-i="${i}"></button>`).join("")}</div><div class="pr"><b>${brl(p[3])}</b><small>${brl(p[3]*.95)} no Pix</small></div><button class="add" data-add="${p[0]}">colocar no carrinho</button></div></article>`}).join("");const r=L.length-shown;$("#more").innerHTML=r>0?`<button class="mb" id="moreBtn"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7"/></svg><span>ver mais produtos (${r})</span></button>`:""}
+function render(){shown=8;chips();grid()}
 function add(id,q=1){const s=sel[id]||0,k=id+":"+s,f=cart.find(i=>i.k===k);f?f.q+=q:cart.push({k,id,s,q});saveC();frete=null;toast("foi pro carrinho! 🦆");if(!$(".drawer"))return;openCart()}
 function close(){$("#layer").innerHTML="";document.body.style.overflow=""}
 function shell(inner,cls){$("#layer").innerHTML=`<div class="veil" data-close></div>${inner}`;document.body.style.overflow="hidden";const f=$("#layer ."+cls+" button, #layer ."+cls+" input");f&&f.focus()}
@@ -339,6 +345,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(!t
  if(d.pay){openCk(2,d.pay);return}
  if(t.id==="payOk"){done();return}
  if(t.id==="goCk"){if(frete!=null)openCk(1);return}
+ if(t.id==="moreBtn"){shown+=8;grid();return}
  if(t.id==="cartBtn"){openCart();return}
  if(d.close!==undefined){close();if(d.go)$("#"+d.go).scrollIntoView({behavior:"smooth"});return}
 });
