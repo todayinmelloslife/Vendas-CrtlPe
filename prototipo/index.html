@@ -177,7 +177,7 @@ footer{background:var(--ink);color:#ddd}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
-<div class="top">frete pra todo o brasil · 10% off na primeira compra com o cupom PATINHO</div>
+<div class="top">frete pra todo o brasil · 10% off na primeira compra: <a href="#cupom" style="color:inherit">deixe seu WhatsApp</a></div>
 <header><div class="hd">
  <a class="logo" href="#inicio"><img src="img/logo.webp" alt="logo ctrl pê: pato verde segurando a tecla"><b>ctrl pê</b></a>
  <nav aria-label="principal"><a href="#loja">loja</a><a href="#categorias">categorias</a><a href="#presentes">presentes</a><a href="#como">como funciona</a><a href="#duvidas">dúvidas</a></nav>
@@ -261,9 +261,9 @@ footer{background:var(--ink);color:#ddd}
  <div id="faq"></div>
 </div></section>
 
-<section class="band news"><div class="w">
- <h2 class="h" style="font-size:clamp(30px,4vw,44px)">10% off na primeira compra</h2>
- <form id="news"><input id="newsEmail" type="email" required placeholder="seu e-mail" aria-label="seu e-mail"><button class="btn k">quero o cupom</button></form>
+<section class="band news" id="cupom"><div class="w">
+ <div><h2 class="h" style="font-size:clamp(30px,4vw,44px)">10% off na primeira compra</h2><p style="margin:6px 0 0">Deixa seu WhatsApp e o cupom aparece na hora.</p></div>
+ <form id="news"><input id="newsZap" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(41) 99999-9999" aria-label="seu WhatsApp com DDD"><button class="btn k">quero o cupom</button><small style="flex-basis:100%">Ao enviar, você topa receber novidades e promoções da ctrl pê no WhatsApp. Dá pra sair quando quiser.</small></form>
 </div></section>
 </main>
 
@@ -347,6 +347,7 @@ document.addEventListener("click",e=>{const t=e.target.closest("button,a");if(!t
  if(t.id==="payOk"){done();return}
  if(t.id==="goCk"){if(frete!=null)openCk(1);return}
  if(t.id==="moreBtn"){shown+=8;grid();return}
+ if(t.id==="copyCp"){navigator.clipboard?.writeText("PATINHO").then(()=>toast("cupom copiado!"),()=>toast("cupom: PATINHO"));return}
  if(t.id==="cartBtn"){openCart();return}
  if(d.close!==undefined){close();if(d.go)$("#"+d.go).scrollIntoView({behavior:"smooth"});return}
 });
@@ -355,9 +356,9 @@ document.addEventListener("change",e=>{if(e.target.name==="fr"){frete=+e.target.
 document.addEventListener("submit",e=>{e.preventDefault();const f=e.target;
  if(f.id==="cepF"){const v=$("#cep").value.replace(/\D/g,"");if(v.length!==8){toast("CEP precisa ter 8 números");return}cepOk=v.slice(0,5)+"-"+v.slice(5);frete=null;openCart();return}
  if(f.id==="ck1"){openCk(2);return}
- if(f.id==="news"){f.innerHTML='<p style="margin:0;font-weight:700">anotado! o cupom PATINHO vale na primeira compra.</p>'}
+ if(f.id==="news"){const z=$("#newsZap").value.replace(/\D/g,"");if(z.length<10||z.length>11){toast("coloca o número com DDD");return}f.innerHTML='<div style="display:grid;gap:8px"><b>prontinho! seu cupom de 10%:</b><div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"><span class="h" style="font-size:34px;background:#fff;border:2px dashed #111;border-radius:12px;padding:4px 16px">PATINHO</span><button type="button" class="btn k" id="copyCp">copiar cupom</button></div><small>Usa no carrinho, na primeira compra. A gente também manda no seu WhatsApp.</small></div>'}
 });
-document.addEventListener("input",e=>{if(e.target.id==="cep"){let v=e.target.value.replace(/\D/g,"").slice(0,8);e.target.value=v.length>5?v.slice(0,5)+"-"+v.slice(5):v}});
+document.addEventListener("input",e=>{if(e.target.id==="newsZap"){const v=e.target.value.replace(/\D/g,"").slice(0,11);e.target.value=v.length>6?`(${v.slice(0,2)}) ${v.slice(2,v.length-4)}-${v.slice(-4)}`:v.length>2?`(${v.slice(0,2)}) ${v.slice(2)}`:v}if(e.target.id==="cep"){let v=e.target.value.replace(/\D/g,"").slice(0,8);e.target.value=v.length>5?v.slice(0,5)+"-"+v.slice(5):v}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
 render();saveC();
 }

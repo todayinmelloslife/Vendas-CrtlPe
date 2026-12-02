@@ -59,6 +59,11 @@ Na Central, a reserva ("tem pronto? então reserva; se não tem, gera ordem de p
 - Produto sem peso ou medidas usa um padrão, mas o certo é preencher na Central.
 - **Origem:** Curitiba/PR. A postagem é na agência dos Correios do bairro Seminário, ao lado da Daju. No Melhor Envio, escolher "postar em agência dos Correios" e usar o CEP do endereço de envio de vocês como origem (confirmar o CEP).
 
+### 5b. Cupom pelo WhatsApp
+- No fim da página, a pessoa deixa o WhatsApp com DDD e o cupom (10% na primeira compra) aparece na hora.
+- O número vai para a Central como cliente com origem "cupom do site", para vocês mandarem novidades. Tem aviso de consentimento (LGPD) e quem pedir sai da lista.
+- O cupom vale **uma vez por CPF/WhatsApp**, e quem confere é o servidor na hora do pagamento.
+
 ### 6. Segurança (mesmo nível da Central e da Caverna)
 CSP sem inline, todo texto passa por `esc()`, carrinho validado no servidor (**o preço sempre vem da Central, nunca do navegador**), limite de tentativas, chaves do Mercado Pago, Melhor Envio e HMAC guardadas fora da pasta do site, CPF do cliente não fica no site (só no Mercado Pago, que exige).
 
