@@ -257,3 +257,20 @@ Cada uma tem um texto curto em cima, para a pessoa, e um texto mais longo depois
 - [ ] CNPJ, e-mail e @ das redes (rodapé).
 - [ ] Política de troca (prazo para avisar de peça quebrada).
 - [ ] Domínio da loja (ex.: `ctrlpe.com.br`).
+
+## Campo semântico de impressão 3D (aplicado no protótipo)
+Usar de forma natural, sem repetir demais na mesma frase: **impressão 3D, impresso em 3D, peça 3D, produto 3D, objeto 3D, impressora 3D, sob encomenda, personalizado, PLA, Curitiba**.
+- Títulos: "objetos 3D pra cada cantinho", "peças 3D mais amadas", "impressão 3D de verdade, feita em Curitiba", "presente impresso em 3D que ninguém mais vai dar igual".
+- Bloco "impressão 3D de verdade": o que é uma peça 3D, do que são feitos (PLA), por que sob encomenda.
+- Descrições de produto: começar pelo tipo + "3D" (ex.: "Chaveiro 3D em formato de câmera instantânea").
+- Rodapé: "Loja de impressão 3D em Curitiba. Objetos 3D y2k, peças 3D decorativas e presentes impressos em 3D".
+- Textos longos sempre quebrados em frases curtas, um parágrafo por ideia.
+
+## Passo a passo do pedido
+1. Escolhe a peça 3D e a cor · 2. Paga no site (Pix ou cartão, Mercado Pago) · 3. A gente imprime sua peça em 3D · 4. Embala e posta nos Correios (Curitiba) · 5. Chega na sua casa, com rastreio.
+
+## Perguntas frequentes (frases completas)
+Quanto tempo demora a entrega do meu pedido? · Vocês entregam no Brasil todo? · Como eu calculo o frete? · Quais são as formas de pagamento? · A peça 3D vem lisa? · Do que é feito o produto 3D? · A cor da peça 3D é igual à da foto? · Posso pedir uma peça 3D personalizada? · O que eu faço se minha peça 3D chegar quebrada? · Posso trocar ou devolver meu pedido? · Como eu acompanho meu pedido?
+
+## WhatsApp
+Botão flutuante em todas as páginas → wa.me/5541992151906 com a mensagem "Oi, ctrl pê! Vim pelo site e quero tirar uma dúvida." O balão abre sozinho uma vez depois de 7 s; fechou, não volta.
